@@ -1,0 +1,59 @@
+{
+  "name": "plot-and-playlist",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Plot & Playlist — discover, track and discuss books, movies and series.",
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "db:check": "node db/check.js",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "preview": "next build && next start",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "test:e2e:analytics": "playwright test -c playwright.analytics.config.js",
+    "db:up": "docker compose up -d db",
+    "db:down": "docker compose down",
+    "db:migrate": "node db/migrate.js",
+    "db:seed": "node db/seed.js",
+    "db:studio": "drizzle-kit studio",
+    "setup": "npm run db:migrate && npm run db:seed",
+    "db:generate": "drizzle-kit generate",
+    "covers:sync": "node db/sync-covers.js",
+    "catalog:grow": "node db/grow-catalog.js",
+    "catalog:missing": "node db/missing-synopsis.js",
+    "catalog:genres": "node db/tag-genres.js",
+    "catalog:sort": "node db/sort-catalog.js",
+    "user:password": "node db/set-password.js",
+    "user:role": "node db/set-role.js",
+    "phase5:setup": "node db/phase5-setup.js"
+  },
+  "dependencies": {
+    "@auth/drizzle-adapter": "^1.11.3",
+    "drizzle-orm": "^0.45.4",
+    "next": "^16.4.6",
+    "next-auth": "^5.0.0-beta.32",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "dotenv": "^18.0.10",
+    "drizzle-kit": "^0.31.11",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.4.6",
+    "prettier": "^3.9.10",
+    "vitest": "^5.1.0"
+  },
+  "type": "module"
+}

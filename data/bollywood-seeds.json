@@ -1,0 +1,1705 @@
+{
+ "_about": "Indian films (Hindi and other Indian languages) for the Bollywood side of each Movies & Series genre. Used by \"npm run catalog:grow -- --genres\". A film only counts as Bollywood if OMDb says India is its first country or an Indian language is its first language. Edit freely: [title, year].",
+ "romance": [
+  [
+   "Dilwale Dulhania Le Jayenge",
+   1995
+  ],
+  [
+   "Kuch Kuch Hota Hai",
+   1998
+  ],
+  [
+   "Jab We Met",
+   2007
+  ],
+  [
+   "Veer-Zaara",
+   2004
+  ],
+  [
+   "Kal Ho Naa Ho",
+   2003
+  ],
+  [
+   "Rab Ne Bana Di Jodi",
+   2008
+  ],
+  [
+   "Yeh Jawaani Hai Deewani",
+   2013
+  ],
+  [
+   "Barfi!",
+   2012
+  ],
+  [
+   "Aashiqui 2",
+   2013
+  ],
+  [
+   "2 States",
+   2014
+  ],
+  [
+   "Hum Dil De Chuke Sanam",
+   1999
+  ],
+  [
+   "Devdas",
+   2002
+  ],
+  [
+   "Mohabbatein",
+   2000
+  ],
+  [
+   "Love Aaj Kal",
+   2009
+  ],
+  [
+   "Rockstar",
+   2011
+  ],
+  [
+   "Ae Dil Hai Mushkil",
+   2016
+  ],
+  [
+   "Tamasha",
+   2015
+  ],
+  [
+   "Raanjhanaa",
+   2013
+  ],
+  [
+   "Sanam Teri Kasam",
+   2016
+  ],
+  [
+   "Kabir Singh",
+   2019
+  ],
+  [
+   "Sita Ramam",
+   2022
+  ],
+  [
+   "96",
+   2018
+  ],
+  [
+   "Premam",
+   2015
+  ],
+  [
+   "Alaipayuthey",
+   2000
+  ],
+  [
+   "Vinnaithaandi Varuvaayaa",
+   2010
+  ],
+  [
+   "Dil Se..",
+   1998
+  ],
+  [
+   "Lootera",
+   2013
+  ],
+  [
+   "Rocky Aur Rani Kii Prem Kahaani",
+   2023
+  ],
+  [
+   "Qayamat Se Qayamat Tak",
+   1988
+  ],
+  [
+   "Maine Pyar Kiya",
+   1989
+  ],
+  [
+   "Badrinath Ki Dulhania",
+   2017
+  ],
+  [
+   "Humpty Sharma Ki Dulhania",
+   2014
+  ],
+  [
+   "Band Baaja Baaraat",
+   2010
+  ],
+  [
+   "The Lunchbox",
+   2013
+  ],
+  [
+   "Sairat",
+   2016
+  ],
+  [
+   "Arjun Reddy",
+   2017
+  ],
+  [
+   "Geetha Govindam",
+   2018
+  ],
+  [
+   "Dil To Pagal Hai",
+   1997
+  ],
+  [
+   "Saathiya",
+   2002
+  ],
+  [
+   "Vivah",
+   2006
+  ],
+  [
+   "Ek Tha Tiger",
+   2012
+  ],
+  [
+   "Shuddh Desi Romance",
+   2013
+  ]
+ ],
+ "comedy": [
+  [
+   "3 Idiots",
+   2009
+  ],
+  [
+   "Hera Pheri",
+   2000
+  ],
+  [
+   "Phir Hera Pheri",
+   2006
+  ],
+  [
+   "Andaz Apna Apna",
+   1994
+  ],
+  [
+   "Munna Bhai M.B.B.S.",
+   2003
+  ],
+  [
+   "Lage Raho Munna Bhai",
+   2006
+  ],
+  [
+   "Golmaal: Fun Unlimited",
+   2006
+  ],
+  [
+   "Chupke Chupke",
+   1975
+  ],
+  [
+   "Golmaal",
+   1979
+  ],
+  [
+   "Jaane Bhi Do Yaaro",
+   1983
+  ],
+  [
+   "Delhi Belly",
+   2011
+  ],
+  [
+   "Welcome",
+   2007
+  ],
+  [
+   "Hungama",
+   2003
+  ],
+  [
+   "Dhamaal",
+   2007
+  ],
+  [
+   "Fukrey",
+   2013
+  ],
+  [
+   "Khosla Ka Ghosla!",
+   2006
+  ],
+  [
+   "Bheja Fry",
+   2007
+  ],
+  [
+   "Chhichhore",
+   2019
+  ],
+  [
+   "Badhaai Ho",
+   2018
+  ],
+  [
+   "Vicky Donor",
+   2012
+  ],
+  [
+   "Tanu Weds Manu",
+   2011
+  ],
+  [
+   "Dream Girl",
+   2019
+  ],
+  [
+   "Bala",
+   2019
+  ],
+  [
+   "Hindi Medium",
+   2017
+  ],
+  [
+   "Piku",
+   2015
+  ],
+  [
+   "Zindagi Na Milegi Dobara",
+   2011
+  ],
+  [
+   "PK",
+   2014
+  ],
+  [
+   "Garam Masala",
+   2005
+  ],
+  [
+   "Bhagam Bhag",
+   2006
+  ],
+  [
+   "Malamaal Weekly",
+   2006
+  ],
+  [
+   "Housefull",
+   2010
+  ],
+  [
+   "No Entry",
+   2005
+  ],
+  [
+   "Padosan",
+   1968
+  ],
+  [
+   "Angoor",
+   1982
+  ],
+  [
+   "Jathi Ratnalu",
+   2021
+  ],
+  [
+   "Panchathantiram",
+   2002
+  ],
+  [
+   "Bangalore Days",
+   2014
+  ],
+  [
+   "Laapataa Ladies",
+   2023
+  ],
+  [
+   "Stree",
+   2018
+  ],
+  [
+   "Bhool Bhulaiyaa",
+   2007
+  ],
+  [
+   "Dil Chahta Hai",
+   2001
+  ]
+ ],
+ "thriller": [
+  [
+   "Drishyam",
+   2015
+  ],
+  [
+   "Drishyam",
+   2013
+  ],
+  [
+   "Kahaani",
+   2012
+  ],
+  [
+   "Andhadhun",
+   2018
+  ],
+  [
+   "Special 26",
+   2013
+  ],
+  [
+   "A Wednesday",
+   2008
+  ],
+  [
+   "Baby",
+   2015
+  ],
+  [
+   "Raman Raghav 2.0",
+   2016
+  ],
+  [
+   "Badla",
+   2019
+  ],
+  [
+   "Ittefaq",
+   2017
+  ],
+  [
+   "Johnny Gaddaar",
+   2007
+  ],
+  [
+   "Race",
+   2008
+  ],
+  [
+   "Don",
+   2006
+  ],
+  [
+   "Wazir",
+   2016
+  ],
+  [
+   "NH10",
+   2015
+  ],
+  [
+   "Raat Akeli Hai",
+   2020
+  ],
+  [
+   "Ratsasan",
+   2018
+  ],
+  [
+   "Vikram Vedha",
+   2017
+  ],
+  [
+   "Kaithi",
+   2019
+  ],
+  [
+   "Kahaani 2: Durga Rani Singh",
+   2016
+  ],
+  [
+   "Black Friday",
+   2004
+  ],
+  [
+   "Satya",
+   1998
+  ],
+  [
+   "Company",
+   2002
+  ],
+  [
+   "Sarkar",
+   2005
+  ],
+  [
+   "Ghajini",
+   2008
+  ],
+  [
+   "Maharaja",
+   2024
+  ],
+  [
+   "Drishyam 2",
+   2022
+  ],
+  [
+   "Mardaani",
+   2014
+  ],
+  [
+   "Raazi",
+   2018
+  ],
+  [
+   "Talvar",
+   2015
+  ],
+  [
+   "Ek Villain",
+   2014
+  ],
+  [
+   "Baazigar",
+   1993
+  ],
+  [
+   "Darr",
+   1993
+  ],
+  [
+   "Kaabil",
+   2017
+  ],
+  [
+   "Kurup",
+   2021
+  ]
+ ],
+ "psychological-thriller": [
+  [
+   "Raman Raghav 2.0",
+   2016
+  ],
+  [
+   "Andhadhun",
+   2018
+  ],
+  [
+   "Ratsasan",
+   2018
+  ],
+  [
+   "Talaash",
+   2012
+  ],
+  [
+   "Kaun",
+   1999
+  ],
+  [
+   "Darr",
+   1993
+  ],
+  [
+   "Baazigar",
+   1993
+  ],
+  [
+   "Gupt: The Hidden Truth",
+   1997
+  ],
+  [
+   "Ek Hasina Thi",
+   2004
+  ],
+  [
+   "Manichitrathazhu",
+   1993
+  ],
+  [
+   "Raat Akeli Hai",
+   2020
+  ],
+  [
+   "Mardaani 2",
+   2019
+  ],
+  [
+   "Shaitan",
+   2011
+  ],
+  [
+   "Forensic",
+   2020
+  ],
+  [
+   "Joseph",
+   2018
+  ],
+  [
+   "Anjaam Pathiraa",
+   2020
+  ],
+  [
+   "Badla",
+   2019
+  ],
+  [
+   "Karthik Calling Karthik",
+   2010
+  ],
+  [
+   "Lucia",
+   2013
+  ],
+  [
+   "Game Over",
+   2019
+  ],
+  [
+   "Fan",
+   2016
+  ],
+  [
+   "Deewangee",
+   2002
+  ],
+  [
+   "Psycho",
+   2020
+  ],
+  [
+   "Haseen Dillruba",
+   2021
+  ],
+  [
+   "Bhoot Police",
+   2021
+  ]
+ ],
+ "horror": [
+  [
+   "Tumbbad",
+   2018
+  ],
+  [
+   "Stree",
+   2018
+  ],
+  [
+   "Bhoot",
+   2003
+  ],
+  [
+   "Raat",
+   1991
+  ],
+  [
+   "Raaz",
+   2002
+  ],
+  [
+   "1920",
+   2008
+  ],
+  [
+   "Pari",
+   2018
+  ],
+  [
+   "Ek Thi Daayan",
+   2013
+  ],
+  [
+   "Bulbbul",
+   2020
+  ],
+  [
+   "Pizza",
+   2012
+  ],
+  [
+   "Kanchana",
+   2011
+  ],
+  [
+   "Pisaasu",
+   2014
+  ],
+  [
+   "Ezra",
+   2017
+  ],
+  [
+   "Bhediya",
+   2022
+  ],
+  [
+   "Roohi",
+   2021
+  ],
+  [
+   "Phoonk",
+   2008
+  ],
+  [
+   "13B: Fear Has a New Address",
+   2009
+  ],
+  [
+   "Munjya",
+   2024
+  ],
+  [
+   "Stree 2",
+   2024
+  ],
+  [
+   "Shaitaan",
+   2024
+  ],
+  [
+   "Darna Mana Hai",
+   2003
+  ],
+  [
+   "Ragini MMS",
+   2011
+  ],
+  [
+   "Veerana",
+   1988
+  ],
+  [
+   "Purana Mandir",
+   1984
+  ],
+  [
+   "Mahal",
+   1949
+  ],
+  [
+   "Bhool Bhulaiyaa 2",
+   2022
+  ],
+  [
+   "Maya",
+   2015
+  ],
+  [
+   "Aval",
+   2017
+  ],
+  [
+   "Chhorii",
+   2021
+  ],
+  [
+   "Bhoothakaalam",
+   2022
+  ],
+  [
+   "Romancham",
+   2023
+  ],
+  [
+   "Bramayugam",
+   2024
+  ]
+ ],
+ "psychological-horror": [
+  [
+   "Bulbbul",
+   2020
+  ],
+  [
+   "13B: Fear Has a New Address",
+   2009
+  ],
+  [
+   "Pari",
+   2018
+  ],
+  [
+   "Aval",
+   2017
+  ],
+  [
+   "Ezra",
+   2017
+  ],
+  [
+   "Phobia",
+   2016
+  ],
+  [
+   "Chhorii",
+   2021
+  ],
+  [
+   "Kaun",
+   1999
+  ],
+  [
+   "Raat",
+   1991
+  ],
+  [
+   "Bhoot",
+   2003
+  ],
+  [
+   "Bhoothakaalam",
+   2022
+  ],
+  [
+   "Bramayugam",
+   2024
+  ],
+  [
+   "Tumbbad",
+   2018
+  ],
+  [
+   "Manichitrathazhu",
+   1993
+  ],
+  [
+   "Darna Zaroori Hai",
+   2006
+  ]
+ ],
+ "gore": [
+  [
+   "Kill",
+   2024
+  ],
+  [
+   "Marco",
+   2024
+  ],
+  [
+   "Animal",
+   2023
+  ],
+  [
+   "Raman Raghav 2.0",
+   2016
+  ],
+  [
+   "NH10",
+   2015
+  ],
+  [
+   "Saani Kaayidham",
+   2022
+  ],
+  [
+   "Rocky",
+   2021
+  ],
+  [
+   "Ugly",
+   2013
+  ],
+  [
+   "Gangs of Wasseypur",
+   2012
+  ],
+  [
+   "Kaithi",
+   2019
+  ],
+  [
+   "Vikram",
+   2022
+  ]
+ ],
+ "mystery": [
+  [
+   "Kahaani",
+   2012
+  ],
+  [
+   "Talvar",
+   2015
+  ],
+  [
+   "Talaash",
+   2012
+  ],
+  [
+   "Detective Byomkesh Bakshy!",
+   2015
+  ],
+  [
+   "Gumnaam",
+   1965
+  ],
+  [
+   "Woh Kaun Thi?",
+   1964
+  ],
+  [
+   "Teesri Manzil",
+   1966
+  ],
+  [
+   "Jewel Thief",
+   1967
+  ],
+  [
+   "Anjaam Pathiraa",
+   2020
+  ],
+  [
+   "Forensic",
+   2020
+  ],
+  [
+   "Joseph",
+   2018
+  ],
+  [
+   "Thupparivaalan",
+   2017
+  ],
+  [
+   "Agent Sai Srinivasa Athreya",
+   2019
+  ],
+  [
+   "Bob Biswas",
+   2021
+  ],
+  [
+   "Ittefaq",
+   1969
+  ],
+  [
+   "Ittefaq",
+   2017
+  ],
+  [
+   "Sonar Kella",
+   1974
+  ],
+  [
+   "Drishyam",
+   2015
+  ],
+  [
+   "Badla",
+   2019
+  ],
+  [
+   "Article 15",
+   2019
+  ],
+  [
+   "Khufiya",
+   2023
+  ],
+  [
+   "Jaane Jaan",
+   2023
+  ],
+  [
+   "Kaun Pravin Tambe?",
+   2022
+  ]
+ ],
+ "action": [
+  [
+   "Sholay",
+   1975
+  ],
+  [
+   "Deewaar",
+   1975
+  ],
+  [
+   "Baahubali: The Beginning",
+   2015
+  ],
+  [
+   "Baahubali 2: The Conclusion",
+   2017
+  ],
+  [
+   "RRR",
+   2022
+  ],
+  [
+   "K.G.F: Chapter 1",
+   2018
+  ],
+  [
+   "K.G.F: Chapter 2",
+   2022
+  ],
+  [
+   "Pushpa: The Rise - Part 1",
+   2021
+  ],
+  [
+   "War",
+   2019
+  ],
+  [
+   "Pathaan",
+   2023
+  ],
+  [
+   "Jawan",
+   2023
+  ],
+  [
+   "Dhoom",
+   2004
+  ],
+  [
+   "Dhoom:2",
+   2006
+  ],
+  [
+   "Singham",
+   2011
+  ],
+  [
+   "Dabangg",
+   2010
+  ],
+  [
+   "Ghajini",
+   2008
+  ],
+  [
+   "Uri: The Surgical Strike",
+   2019
+  ],
+  [
+   "Tiger Zinda Hai",
+   2017
+  ],
+  [
+   "Vikram",
+   2022
+  ],
+  [
+   "Kaithi",
+   2019
+  ],
+  [
+   "Master",
+   2021
+  ],
+  [
+   "Jailer",
+   2023
+  ],
+  [
+   "Leo",
+   2023
+  ],
+  [
+   "Salaar: Part 1 - Ceasefire",
+   2023
+  ],
+  [
+   "Agneepath",
+   2012
+  ],
+  [
+   "Shershaah",
+   2021
+  ],
+  [
+   "Rowdy Rathore",
+   2012
+  ],
+  [
+   "Kantara",
+   2022
+  ],
+  [
+   "Bang Bang",
+   2014
+  ],
+  [
+   "Animal",
+   2023
+  ],
+  [
+   "Kill",
+   2024
+  ],
+  [
+   "Wanted",
+   2009
+  ],
+  [
+   "Pokiri",
+   2006
+  ],
+  [
+   "Mersal",
+   2017
+  ],
+  [
+   "Pushpa 2: The Rule",
+   2024
+  ],
+  [
+   "Fighter",
+   2024
+  ]
+ ],
+ "superhero": [
+  [
+   "Krrish",
+   2006
+  ],
+  [
+   "Krrish 3",
+   2013
+  ],
+  [
+   "Ra.One",
+   2011
+  ],
+  [
+   "Minnal Murali",
+   2021
+  ],
+  [
+   "Brahmastra Part One: Shiva",
+   2022
+  ],
+  [
+   "Mr. India",
+   1987
+  ],
+  [
+   "Shiva Ka Insaaf",
+   1985
+  ],
+  [
+   "A Flying Jatt",
+   2016
+  ],
+  [
+   "Hanu-Man",
+   2024
+  ],
+  [
+   "Bhavesh Joshi Superhero",
+   2018
+  ],
+  [
+   "Drona",
+   2008
+  ],
+  [
+   "Koi... Mil Gaya",
+   2003
+  ]
+ ],
+ "fantasy": [
+  [
+   "Baahubali: The Beginning",
+   2015
+  ],
+  [
+   "Baahubali 2: The Conclusion",
+   2017
+  ],
+  [
+   "Magadheera",
+   2009
+  ],
+  [
+   "Eega",
+   2012
+  ],
+  [
+   "Brahmastra Part One: Shiva",
+   2022
+  ],
+  [
+   "Tumbbad",
+   2018
+  ],
+  [
+   "Paheli",
+   2005
+  ],
+  [
+   "Hanu-Man",
+   2024
+  ],
+  [
+   "Mr. India",
+   1987
+  ],
+  [
+   "Kantara",
+   2022
+  ],
+  [
+   "Aladin",
+   2009
+  ],
+  [
+   "Bhoothnath",
+   2008
+  ],
+  [
+   "Chamatkar",
+   1992
+  ],
+  [
+   "Kalki 2898 AD",
+   2024
+  ],
+  [
+   "Bramayugam",
+   2024
+  ],
+  [
+   "Chhota Chetan",
+   1998
+  ]
+ ],
+ "scifi": [
+  [
+   "Koi... Mil Gaya",
+   2003
+  ],
+  [
+   "Enthiran",
+   2010
+  ],
+  [
+   "2.0",
+   2018
+  ],
+  [
+   "Ra.One",
+   2011
+  ],
+  [
+   "Kalki 2898 AD",
+   2024
+  ],
+  [
+   "Indru Netru Naalai",
+   2015
+  ],
+  [
+   "Love Story 2050",
+   2008
+  ],
+  [
+   "Action Replayy",
+   2010
+  ],
+  [
+   "Tik Tik Tik",
+   2018
+  ],
+  [
+   "24",
+   2016
+  ],
+  [
+   "Aditya 369",
+   1991
+  ],
+  [
+   "Mr. India",
+   1987
+  ],
+  [
+   "Cargo",
+   2019
+  ],
+  [
+   "Maanaadu",
+   2021
+  ]
+ ],
+ "animation": [
+  [
+   "Hanuman",
+   2005
+  ],
+  [
+   "Roadside Romeo",
+   2008
+  ],
+  [
+   "Arjun: The Warrior Prince",
+   2012
+  ],
+  [
+   "Mahayoddha Rama",
+   2016
+  ],
+  [
+   "Chhota Bheem and the Throne of Bali",
+   2013
+  ],
+  [
+   "Bal Ganesh",
+   2007
+  ],
+  [
+   "Motu Patlu: King of Kings",
+   2016
+  ],
+  [
+   "Return of Hanuman",
+   2007
+  ],
+  [
+   "Delhi Safari",
+   2012
+  ],
+  [
+   "Kochadaiiyaan",
+   2014
+  ],
+  [
+   "Ramayana: The Legend of Prince Rama",
+   1992
+  ],
+  [
+   "Toonpur Ka Superrhero",
+   2010
+  ]
+ ],
+ "family": [
+  [
+   "Taare Zameen Par",
+   2007
+  ],
+  [
+   "Koi... Mil Gaya",
+   2003
+  ],
+  [
+   "Chillar Party",
+   2011
+  ],
+  [
+   "Stanley Ka Dabba",
+   2011
+  ],
+  [
+   "I Am Kalam",
+   2010
+  ],
+  [
+   "Makdee",
+   2002
+  ],
+  [
+   "The Blue Umbrella",
+   2005
+  ],
+  [
+   "Dhanak",
+   2015
+  ],
+  [
+   "Hindi Medium",
+   2017
+  ],
+  [
+   "Bhoothnath",
+   2008
+  ],
+  [
+   "Hichki",
+   2018
+  ],
+  [
+   "Nil Battey Sannata",
+   2015
+  ],
+  [
+   "Iqbal",
+   2005
+  ],
+  [
+   "Paa",
+   2009
+  ],
+  [
+   "Kabhi Khushi Kabhie Gham...",
+   2001
+  ],
+  [
+   "Hum Saath-Saath Hain",
+   1999
+  ],
+  [
+   "Baghban",
+   2003
+  ],
+  [
+   "Vivah",
+   2006
+  ],
+  [
+   "Dangal",
+   2016
+  ],
+  [
+   "Secret Superstar",
+   2017
+  ],
+  [
+   "Bajrangi Bhaijaan",
+   2015
+  ],
+  [
+   "Gippi",
+   2013
+  ],
+  [
+   "Jalpari: The Desert Mermaid",
+   2012
+  ],
+  [
+   "Hum Aapke Hain Koun..!",
+   1994
+  ]
+ ],
+ "historical": [
+  [
+   "Lagaan: Once Upon a Time in India",
+   2001
+  ],
+  [
+   "Jodhaa Akbar",
+   2008
+  ],
+  [
+   "Bajirao Mastani",
+   2015
+  ],
+  [
+   "Padmaavat",
+   2018
+  ],
+  [
+   "Border",
+   1997
+  ],
+  [
+   "LOC: Kargil",
+   2003
+  ],
+  [
+   "Lakshya",
+   2004
+  ],
+  [
+   "Uri: The Surgical Strike",
+   2019
+  ],
+  [
+   "Shershaah",
+   2021
+  ],
+  [
+   "Mughal-E-Azam",
+   1960
+  ],
+  [
+   "Rang De Basanti",
+   2006
+  ],
+  [
+   "The Legend of Bhagat Singh",
+   2002
+  ],
+  [
+   "Mangal Pandey: The Rising",
+   2005
+  ],
+  [
+   "Tanhaji: The Unsung Warrior",
+   2020
+  ],
+  [
+   "Manikarnika: The Queen of Jhansi",
+   2019
+  ],
+  [
+   "Kesari",
+   2019
+  ],
+  [
+   "Sardar Udham",
+   2021
+  ],
+  [
+   "Ponniyin Selvan: Part I",
+   2022
+  ],
+  [
+   "Sam Bahadur",
+   2023
+  ],
+  [
+   "Panipat",
+   2019
+  ],
+  [
+   "Raazi",
+   2018
+  ],
+  [
+   "Haqeeqat",
+   1964
+  ],
+  [
+   "Gold",
+   2018
+  ],
+  [
+   "Asoka",
+   2001
+  ],
+  [
+   "Chhaava",
+   2025
+  ],
+  [
+   "The Ghazi Attack",
+   2017
+  ],
+  [
+   "Gunjan Saxena: The Kargil Girl",
+   2020
+  ],
+  [
+   "Ponniyin Selvan: Part II",
+   2023
+  ]
+ ],
+ "drama": [
+  [
+   "Mother India",
+   1957
+  ],
+  [
+   "Pyaasa",
+   1957
+  ],
+  [
+   "Guide",
+   1965
+  ],
+  [
+   "Anand",
+   1971
+  ],
+  [
+   "Swades",
+   2004
+  ],
+  [
+   "Taare Zameen Par",
+   2007
+  ],
+  [
+   "Dangal",
+   2016
+  ],
+  [
+   "Udaan",
+   2010
+  ],
+  [
+   "Masaan",
+   2015
+  ],
+  [
+   "Gully Boy",
+   2019
+  ],
+  [
+   "Super 30",
+   2019
+  ],
+  [
+   "12th Fail",
+   2023
+  ],
+  [
+   "Pink",
+   2016
+  ],
+  [
+   "Article 15",
+   2019
+  ],
+  [
+   "Paan Singh Tomar",
+   2012
+  ],
+  [
+   "Chak De! India",
+   2007
+  ],
+  [
+   "Bhaag Milkha Bhaag",
+   2013
+  ],
+  [
+   "Black",
+   2005
+  ],
+  [
+   "Queen",
+   2013
+  ],
+  [
+   "English Vinglish",
+   2012
+  ],
+  [
+   "Court",
+   2014
+  ],
+  [
+   "Pather Panchali",
+   1955
+  ],
+  [
+   "Charulata",
+   1964
+  ],
+  [
+   "Jai Bhim",
+   2021
+  ],
+  [
+   "Asuran",
+   2019
+  ],
+  [
+   "Kumbalangi Nights",
+   2019
+  ],
+  [
+   "Visaranai",
+   2015
+  ],
+  [
+   "Thappad",
+   2020
+  ],
+  [
+   "My Name Is Khan",
+   2010
+  ],
+  [
+   "Kai Po Che!",
+   2013
+  ],
+  [
+   "Haider",
+   2014
+  ],
+  [
+   "Maqbool",
+   2003
+  ],
+  [
+   "Omkara",
+   2006
+  ],
+  [
+   "Newton",
+   2017
+  ],
+  [
+   "Soorarai Pottru",
+   2020
+  ],
+  [
+   "Nayakan",
+   1987
+  ],
+  [
+   "Anbe Sivam",
+   2003
+  ],
+  [
+   "Manjummel Boys",
+   2024
+  ],
+  [
+   "Super Deluxe",
+   2019
+  ],
+  [
+   "Kabhi Khushi Kabhie Gham...",
+   2001
+  ]
+ ],
+ "documentary": [
+  [
+   "All That Breathes",
+   2022
+  ],
+  [
+   "Writing with Fire",
+   2021
+  ],
+  [
+   "Supermen of Malegaon",
+   2008
+  ],
+  [
+   "Katiyabaaz",
+   2013
+  ],
+  [
+   "An Insignificant Man",
+   2016
+  ],
+  [
+   "Gulabi Gang",
+   2012
+  ],
+  [
+   "While We Watched",
+   2022
+  ],
+  [
+   "Celluloid Man",
+   2012
+  ],
+  [
+   "Jai Bhim Comrade",
+   2011
+  ],
+  [
+   "Ram Ke Naam",
+   1992
+  ],
+  [
+   "The Elephant Whisperers",
+   2022
+  ]
+ ]
+}

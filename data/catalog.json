@@ -1,0 +1,4865 @@
+[
+ {
+  "id": "hillhouse",
+  "title": "The Haunting of Hill House",
+  "creator": "Shirley Jackson",
+  "type": "Book",
+  "genres": [
+   "horror",
+   "classics"
+  ],
+  "rating": 4.4,
+  "colors": [
+   "#1d2a33",
+   "#0b1115"
+  ],
+  "font": "f-serif",
+  "motif": "house",
+  "year": null
+ },
+ {
+  "id": "it",
+  "title": "It",
+  "creator": "Stephen King",
+  "type": "Book",
+  "genres": [
+   "horror"
+  ],
+  "rating": 4.6,
+  "colors": [
+   "#151515",
+   "#2b0b0b"
+  ],
+  "font": "f-osw",
+  "motif": "ghost",
+  "year": null
+ },
+ {
+  "id": "mexgothic",
+  "title": "Mexican Gothic",
+  "creator": "Silvia Moreno-Garcia",
+  "type": "Book",
+  "genres": [
+   "horror"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#1f3324",
+   "#3d1418"
+  ],
+  "font": "f-serif",
+  "motif": "rose",
+  "year": null
+ },
+ {
+  "id": "birdbox",
+  "title": "Bird Box",
+  "creator": "Josh Malerman",
+  "type": "Book",
+  "genres": [
+   "horror",
+   "thriller"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#2a2a2a",
+   "#0e0e0e"
+  ],
+  "font": "f-serif",
+  "motif": "eyeoff",
+  "year": null
+ },
+ {
+  "id": "silentpatient",
+  "title": "The Silent Patient",
+  "creator": "Alex Michaelides",
+  "type": "Book",
+  "genres": [
+   "thriller",
+   "mystery",
+   "horror"
+  ],
+  "rating": 4.5,
+  "colors": [
+   "#d9cbb5",
+   "#8b7a62"
+  ],
+  "font": "f-serif",
+  "motif": "finger",
+  "year": null
+ },
+ {
+  "id": "exorcist",
+  "title": "The Exorcist",
+  "creator": "William Peter Blatty",
+  "type": "Book",
+  "genres": [
+   "horror",
+   "classics"
+  ],
+  "rating": 4.5,
+  "colors": [
+   "#2c2a1c",
+   "#0b0a07"
+  ],
+  "font": "f-serif",
+  "motif": "house",
+  "year": null
+ },
+ {
+  "id": "dracula",
+  "title": "Dracula",
+  "creator": "Bram Stoker",
+  "type": "Book",
+  "genres": [
+   "horror",
+   "classics"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#4a0d14",
+   "#14080a"
+  ],
+  "font": "f-dm",
+  "motif": "moon",
+  "year": null
+ },
+ {
+  "id": "frankenstein",
+  "title": "Frankenstein",
+  "creator": "Mary Shelley",
+  "type": "Book",
+  "genres": [
+   "horror",
+   "classics",
+   "scifi"
+  ],
+  "rating": 4.1,
+  "colors": [
+   "#24313a",
+   "#0c1216"
+  ],
+  "font": "f-dm",
+  "motif": "bolt",
+  "year": null
+ },
+ {
+  "id": "atomichabits",
+  "title": "Atomic Habits",
+  "creator": "James Clear",
+  "type": "Book",
+  "genres": [
+   "nonfiction"
+  ],
+  "rating": 4.6,
+  "colors": [
+   "#efe6d3",
+   "#cbb894"
+  ],
+  "font": "f-dm",
+  "motif": "layers",
+  "year": null
+ },
+ {
+  "id": "evelynhugo",
+  "title": "The Seven Husbands of Evelyn Hugo",
+  "creator": "Taylor Jenkins Reid",
+  "type": "Book",
+  "genres": [
+   "drama",
+   "romance"
+  ],
+  "rating": 4.5,
+  "colors": [
+   "#1f4d33",
+   "#0d2b1c"
+  ],
+  "font": "f-serif",
+  "motif": "crown",
+  "year": null
+ },
+ {
+  "id": "pride",
+  "title": "Pride and Prejudice",
+  "creator": "Jane Austen",
+  "type": "Book",
+  "genres": [
+   "romance",
+   "classics"
+  ],
+  "rating": 4.6,
+  "colors": [
+   "#efe2c8",
+   "#c8a97d"
+  ],
+  "font": "f-ital",
+  "motif": "rose",
+  "year": null
+ },
+ {
+  "id": "nightcircus",
+  "title": "The Night Circus",
+  "creator": "Erin Morgenstern",
+  "type": "Book",
+  "genres": [
+   "fantasy"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#1b1b22",
+   "#5a0e18"
+  ],
+  "font": "f-serif",
+  "motif": "star",
+  "year": null
+ },
+ {
+  "id": "gonegirl",
+  "title": "Gone Girl",
+  "creator": "Gillian Flynn",
+  "type": "Book",
+  "genres": [
+   "thriller",
+   "mystery"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#2b3540",
+   "#0f141a"
+  ],
+  "font": "f-osw",
+  "motif": "tear",
+  "year": null
+ },
+ {
+  "id": "rebecca",
+  "title": "Rebecca",
+  "creator": "Daphne du Maurier",
+  "type": "Book",
+  "genres": [
+   "mystery",
+   "classics",
+   "romance"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#3a2c38",
+   "#140f15"
+  ],
+  "font": "f-ital",
+  "motif": "key",
+  "year": null
+ },
+ {
+  "id": "thursday",
+  "title": "The Thursday Murder Club",
+  "creator": "Richard Osman",
+  "type": "Book",
+  "genres": [
+   "mystery",
+   "comedy"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#f2c94c",
+   "#c6862b"
+  ],
+  "font": "f-dm",
+  "motif": "search",
+  "year": null
+ },
+ {
+  "id": "hailmary",
+  "title": "Project Hail Mary",
+  "creator": "Andy Weir",
+  "type": "Book",
+  "genres": [
+   "scifi"
+  ],
+  "rating": 4.7,
+  "colors": [
+   "#0f2340",
+   "#05080f"
+  ],
+  "font": "f-osw",
+  "motif": "planet",
+  "year": null
+ },
+ {
+  "id": "beachread",
+  "title": "Beach Read",
+  "creator": "Emily Henry",
+  "type": "Book",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": 4.1,
+  "colors": [
+   "#7fc6c9",
+   "#f2a7a0"
+  ],
+  "font": "f-ital",
+  "motif": "heart",
+  "year": null
+ },
+ {
+  "id": "booklovers",
+  "title": "Book Lovers",
+  "creator": "Emily Henry",
+  "type": "Book",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#f6b8b2",
+   "#e27a72"
+  ],
+  "font": "f-ital",
+  "motif": "book",
+  "year": null
+ },
+ {
+  "id": "achilles",
+  "title": "The Song of Achilles",
+  "creator": "Madeline Miller",
+  "type": "Book",
+  "genres": [
+   "fantasy",
+   "drama"
+  ],
+  "rating": 4.5,
+  "colors": [
+   "#1a1a1a",
+   "#3a2a10"
+  ],
+  "font": "f-serif",
+  "motif": "swords",
+  "year": null
+ },
+ {
+  "id": "sapiens",
+  "title": "Sapiens",
+  "creator": "Yuval Noah Harari",
+  "type": "Book",
+  "genres": [
+   "nonfiction"
+  ],
+  "rating": 4.4,
+  "colors": [
+   "#f4efe6",
+   "#d8cbb3"
+  ],
+  "font": "f-osw",
+  "motif": "globe",
+  "year": null
+ },
+ {
+  "id": "educated",
+  "title": "Educated",
+  "creator": "Tara Westover",
+  "type": "Book",
+  "genres": [
+   "nonfiction",
+   "drama"
+  ],
+  "rating": 4.5,
+  "colors": [
+   "#e9e4da",
+   "#a7b0a8"
+  ],
+  "font": "f-dm",
+  "motif": "school",
+  "year": null
+ },
+ {
+  "id": "andthen",
+  "title": "And Then There Were None",
+  "creator": "Agatha Christie",
+  "type": "Book",
+  "genres": [
+   "mystery",
+   "classics",
+   "thriller"
+  ],
+  "rating": 4.6,
+  "colors": [
+   "#2b2b2b",
+   "#5a1a1a"
+  ],
+  "font": "f-serif",
+  "motif": "key",
+  "year": null
+ },
+ {
+  "id": "hobbit",
+  "title": "The Hobbit",
+  "creator": "J.R.R. Tolkien",
+  "type": "Book",
+  "genres": [
+   "fantasy",
+   "classics"
+  ],
+  "rating": 4.6,
+  "colors": [
+   "#2c4a2a",
+   "#14240f"
+  ],
+  "font": "f-dm",
+  "motif": "compass",
+  "year": null
+ },
+ {
+  "id": "dunebook",
+  "title": "Dune",
+  "creator": "Frank Herbert",
+  "type": "Book",
+  "genres": [
+   "scifi",
+   "classics"
+  ],
+  "rating": 4.5,
+  "colors": [
+   "#e09a3e",
+   "#7a3510"
+  ],
+  "font": "f-osw",
+  "motif": "planet",
+  "year": null
+ },
+ {
+  "id": "lessons",
+  "title": "Lessons in Chemistry",
+  "creator": "Bonnie Garmus",
+  "type": "Book",
+  "genres": [
+   "comedy",
+   "drama"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#e85a4f",
+   "#a8302a"
+  ],
+  "font": "f-dm",
+  "motif": "bolt",
+  "year": null
+ },
+ {
+  "id": "creatures",
+  "title": "Remarkably Bright Creatures",
+  "creator": "Shelby Van Pelt",
+  "type": "Book",
+  "genres": [
+   "comedy",
+   "drama"
+  ],
+  "rating": 4.4,
+  "colors": [
+   "#1e5a74",
+   "#0a2c3c"
+  ],
+  "font": "f-serif",
+  "motif": "tear",
+  "year": null
+ },
+ {
+  "id": "notebook",
+  "title": "The Notebook",
+  "creator": "Nicholas Sparks",
+  "type": "Book",
+  "genres": [
+   "romance",
+   "drama"
+  ],
+  "rating": 4.1,
+  "colors": [
+   "#cfe0e6",
+   "#7a9aa8"
+  ],
+  "font": "f-ital",
+  "motif": "heart",
+  "year": null
+ },
+ {
+  "id": "mebefore",
+  "title": "Me Before You",
+  "creator": "Jojo Moyes",
+  "type": "Book",
+  "genres": [
+   "romance",
+   "drama"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#f4d34a",
+   "#e0a020"
+  ],
+  "font": "f-dm",
+  "motif": "heart",
+  "year": null
+ },
+ {
+  "id": "girltrain",
+  "title": "The Girl on the Train",
+  "creator": "Paula Hawkins",
+  "type": "Book",
+  "genres": [
+   "thriller",
+   "mystery"
+  ],
+  "rating": 4,
+  "colors": [
+   "#3a4a5a",
+   "#121a22"
+  ],
+  "font": "f-osw",
+  "motif": "eyeoff",
+  "year": null
+ },
+ {
+  "id": "verity",
+  "title": "Verity",
+  "creator": "Colleen Hoover",
+  "type": "Book",
+  "genres": [
+   "thriller",
+   "romance"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#1a1a1a",
+   "#3a0a10"
+  ],
+  "font": "f-osw",
+  "motif": "finger",
+  "year": null
+ },
+ {
+  "id": "womanwindow",
+  "title": "The Woman in the Window",
+  "creator": "A.J. Finn",
+  "type": "Book",
+  "genres": [
+   "thriller"
+  ],
+  "rating": 4,
+  "colors": [
+   "#2a3238",
+   "#0c1014"
+  ],
+  "font": "f-serif",
+  "motif": "house",
+  "year": null
+ },
+ {
+  "id": "hound",
+  "title": "The Hound of the Baskervilles",
+  "creator": "Arthur Conan Doyle",
+  "type": "Book",
+  "genres": [
+   "mystery",
+   "classics"
+  ],
+  "rating": 4.1,
+  "colors": [
+   "#3a3a26",
+   "#141408"
+  ],
+  "font": "f-serif",
+  "motif": "search",
+  "year": null
+ },
+ {
+  "id": "acotar",
+  "title": "A Court of Thorns and Roses",
+  "creator": "Sarah J. Maas",
+  "type": "Book",
+  "genres": [
+   "fantasy",
+   "romance"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#1a2a3a",
+   "#5a1a2a"
+  ],
+  "font": "f-serif",
+  "motif": "rose",
+  "year": null
+ },
+ {
+  "id": "circe",
+  "title": "Circe",
+  "creator": "Madeline Miller",
+  "type": "Book",
+  "genres": [
+   "fantasy",
+   "drama"
+  ],
+  "rating": 4.4,
+  "colors": [
+   "#d8a040",
+   "#7a3a10"
+  ],
+  "font": "f-osw",
+  "motif": "sparkle",
+  "year": null
+ },
+ {
+  "id": "namewind",
+  "title": "The Name of the Wind",
+  "creator": "Patrick Rothfuss",
+  "type": "Book",
+  "genres": [
+   "fantasy"
+  ],
+  "rating": 4.5,
+  "colors": [
+   "#4a2a1a",
+   "#120804"
+  ],
+  "font": "f-serif",
+  "motif": "compass",
+  "year": null
+ },
+ {
+  "id": "martian",
+  "title": "The Martian",
+  "creator": "Andy Weir",
+  "type": "Book",
+  "genres": [
+   "scifi",
+   "comedy"
+  ],
+  "rating": 4.6,
+  "colors": [
+   "#c8582a",
+   "#3a1408"
+  ],
+  "font": "f-osw",
+  "motif": "planet",
+  "year": null
+ },
+ {
+  "id": "klara",
+  "title": "Klara and the Sun",
+  "creator": "Kazuo Ishiguro",
+  "type": "Book",
+  "genres": [
+   "scifi",
+   "drama"
+  ],
+  "rating": 4,
+  "colors": [
+   "#f2d88a",
+   "#c88a3a"
+  ],
+  "font": "f-dm",
+  "motif": "sparkle",
+  "year": null
+ },
+ {
+  "id": "ender",
+  "title": "Ender's Game",
+  "creator": "Orson Scott Card",
+  "type": "Book",
+  "genres": [
+   "scifi",
+   "classics"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#1a2a4a",
+   "#05080f"
+  ],
+  "font": "f-osw",
+  "motif": "star",
+  "year": null
+ },
+ {
+  "id": "kiterunner",
+  "title": "The Kite Runner",
+  "creator": "Khaled Hosseini",
+  "type": "Book",
+  "genres": [
+   "drama"
+  ],
+  "rating": 4.4,
+  "colors": [
+   "#d8b080",
+   "#8a5a30"
+  ],
+  "font": "f-serif",
+  "motif": "tear",
+  "year": null
+ },
+ {
+  "id": "becoming",
+  "title": "Becoming",
+  "creator": "Michelle Obama",
+  "type": "Book",
+  "genres": [
+   "nonfiction"
+  ],
+  "rating": 4.6,
+  "colors": [
+   "#e8e0d4",
+   "#b0a090"
+  ],
+  "font": "f-dm",
+  "motif": "star",
+  "year": null
+ },
+ {
+  "id": "thinking",
+  "title": "Thinking, Fast and Slow",
+  "creator": "Daniel Kahneman",
+  "type": "Book",
+  "genres": [
+   "nonfiction"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#f2f2ec",
+   "#c8c8b8"
+  ],
+  "font": "f-osw",
+  "motif": "brain",
+  "year": null
+ },
+ {
+  "id": "quiet",
+  "title": "Quiet",
+  "creator": "Susan Cain",
+  "type": "Book",
+  "genres": [
+   "nonfiction"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#dfe8ea",
+   "#9ab0b8"
+  ],
+  "font": "f-dm",
+  "motif": "moon",
+  "year": null
+ },
+ {
+  "id": "goodomens",
+  "title": "Good Omens",
+  "creator": "Neil Gaiman & Terry Pratchett",
+  "type": "Book",
+  "genres": [
+   "comedy",
+   "fantasy"
+  ],
+  "rating": 4.4,
+  "colors": [
+   "#2a2a2a",
+   "#7a1a1a"
+  ],
+  "font": "f-dm",
+  "motif": "laugh",
+  "year": null
+ },
+ {
+  "id": "dune2",
+  "title": "Dune: Part Two",
+  "creator": "Denis Villeneuve",
+  "type": "Movie",
+  "genres": [
+   "scifi",
+   "action"
+  ],
+  "rating": 8.5,
+  "colors": [
+   "#f0a23b",
+   "#5a1c08"
+  ],
+  "font": "f-osw",
+  "motif": "planet",
+  "year": 2024
+ },
+ {
+  "id": "sunrise",
+  "title": "Before Sunrise",
+  "creator": "Richard Linklater",
+  "type": "Movie",
+  "genres": [
+   "romance",
+   "drama"
+  ],
+  "rating": 8.1,
+  "colors": [
+   "#2a3a5a",
+   "#c9775a"
+  ],
+  "font": "f-ital",
+  "motif": "heart",
+  "year": 1995
+ },
+ {
+  "id": "percy",
+  "title": "Percy Jackson and the Olympians",
+  "creator": "Disney+",
+  "type": "Series",
+  "genres": [
+   "fantasy",
+   "action"
+  ],
+  "rating": 7.6,
+  "colors": [
+   "#1d4a6a",
+   "#0b1b2a"
+  ],
+  "font": "f-serif",
+  "motif": "bolt",
+  "year": 2023
+ },
+ {
+  "id": "fleabag",
+  "title": "Fleabag",
+  "creator": "Phoebe Waller-Bridge",
+  "type": "Series",
+  "genres": [
+   "comedy",
+   "drama"
+  ],
+  "rating": 8.7,
+  "colors": [
+   "#3a1c24",
+   "#140a0d"
+  ],
+  "font": "f-osw",
+  "motif": "coffee",
+  "year": 2016
+ },
+ {
+  "id": "nottinghill",
+  "title": "Notting Hill",
+  "creator": "Roger Michell",
+  "type": "Movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": 7.1,
+  "colors": [
+   "#f4f0ea",
+   "#bcd3e8"
+  ],
+  "font": "f-serif",
+  "motif": "book",
+  "year": 1999
+ },
+ {
+  "id": "tatb",
+  "title": "To All the Boys I've Loved Before",
+  "creator": "Susan Johnson",
+  "type": "Movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": 7,
+  "colors": [
+   "#f9d6dc",
+   "#e9a3b4"
+  ],
+  "font": "f-ital",
+  "motif": "heart",
+  "year": 2018
+ },
+ {
+  "id": "proposal",
+  "title": "The Proposal",
+  "creator": "Anne Fletcher",
+  "type": "Movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": 6.7,
+  "colors": [
+   "#f6f1ee",
+   "#d0bfb6"
+  ],
+  "font": "f-osw",
+  "motif": "crown",
+  "year": 2009
+ },
+ {
+  "id": "emily",
+  "title": "Emily in Paris",
+  "creator": "Darren Star",
+  "type": "Series",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": 7,
+  "colors": [
+   "#f6c6d2",
+   "#e17a98"
+  ],
+  "font": "f-ital",
+  "motif": "globe",
+  "year": 2020
+ },
+ {
+  "id": "anyonebut",
+  "title": "Anyone But You",
+  "creator": "Will Gluck",
+  "type": "Movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": 6.6,
+  "colors": [
+   "#7fb6e0",
+   "#f0d7b2"
+  ],
+  "font": "f-dm",
+  "motif": "heart",
+  "year": 2023
+ },
+ {
+  "id": "crazyrich",
+  "title": "Crazy Rich Asians",
+  "creator": "Jon M. Chu",
+  "type": "Movie",
+  "genres": [
+   "romance",
+   "comedy",
+   "drama"
+  ],
+  "rating": 7.3,
+  "colors": [
+   "#1f8a7a",
+   "#0e4a44"
+  ],
+  "font": "f-osw",
+  "motif": "crown",
+  "year": 2018
+ },
+ {
+  "id": "darkknight",
+  "title": "The Dark Knight",
+  "creator": "Christopher Nolan",
+  "type": "Movie",
+  "genres": [
+   "action",
+   "thriller"
+  ],
+  "rating": 9,
+  "colors": [
+   "#1a2a3a",
+   "#05080c"
+  ],
+  "font": "f-serif",
+  "motif": "moon",
+  "year": 2008
+ },
+ {
+  "id": "pp2005",
+  "title": "Pride & Prejudice (2005)",
+  "creator": "Joe Wright",
+  "type": "Movie",
+  "genres": [
+   "romance",
+   "drama",
+   "classics"
+  ],
+  "rating": 7.8,
+  "colors": [
+   "#cfd8c4",
+   "#7a8a6a"
+  ],
+  "font": "f-ital",
+  "motif": "rose",
+  "year": 2005
+ },
+ {
+  "id": "gonegirlm",
+  "title": "Gone Girl (Film)",
+  "creator": "David Fincher",
+  "type": "Movie",
+  "genres": [
+   "thriller",
+   "mystery"
+  ],
+  "rating": 8.1,
+  "colors": [
+   "#3a4550",
+   "#12171c"
+  ],
+  "font": "f-osw",
+  "motif": "tear",
+  "year": 2014
+ },
+ {
+  "id": "knivesout",
+  "title": "Knives Out",
+  "creator": "Rian Johnson",
+  "type": "Movie",
+  "genres": [
+   "mystery",
+   "comedy"
+  ],
+  "rating": 7.9,
+  "colors": [
+   "#5a2a1a",
+   "#1a0c08"
+  ],
+  "font": "f-serif",
+  "motif": "key",
+  "year": 2019
+ },
+ {
+  "id": "getout",
+  "title": "Get Out",
+  "creator": "Jordan Peele",
+  "type": "Movie",
+  "genres": [
+   "horror",
+   "thriller"
+  ],
+  "rating": 7.8,
+  "colors": [
+   "#2a1a1a",
+   "#000"
+  ],
+  "font": "f-osw",
+  "motif": "eyeoff",
+  "year": 2017
+ },
+ {
+  "id": "conjuring",
+  "title": "The Conjuring",
+  "creator": "James Wan",
+  "type": "Movie",
+  "genres": [
+   "horror"
+  ],
+  "rating": 7.5,
+  "colors": [
+   "#222a2e",
+   "#070a0c"
+  ],
+  "font": "f-serif",
+  "motif": "house",
+  "year": 2013
+ },
+ {
+  "id": "strangerthings",
+  "title": "Stranger Things",
+  "creator": "The Duffer Brothers",
+  "type": "Series",
+  "genres": [
+   "horror",
+   "scifi"
+  ],
+  "rating": 8.7,
+  "colors": [
+   "#3a0a0a",
+   "#0a0505"
+  ],
+  "font": "f-dm",
+  "motif": "bolt",
+  "year": 2016
+ },
+ {
+  "id": "hillhouses",
+  "title": "The Haunting of Hill House (Series)",
+  "creator": "Mike Flanagan",
+  "type": "Series",
+  "genres": [
+   "horror",
+   "drama"
+  ],
+  "rating": 8.6,
+  "colors": [
+   "#15222a",
+   "#05090b"
+  ],
+  "font": "f-serif",
+  "motif": "ghost",
+  "year": 2018
+ },
+ {
+  "id": "sherlock",
+  "title": "Sherlock",
+  "creator": "BBC",
+  "type": "Series",
+  "genres": [
+   "mystery",
+   "thriller"
+  ],
+  "rating": 9.1,
+  "colors": [
+   "#2a3036",
+   "#0c0f12"
+  ],
+  "font": "f-osw",
+  "motif": "search",
+  "year": 2010
+ },
+ {
+  "id": "mindhunter",
+  "title": "Mindhunter",
+  "creator": "David Fincher",
+  "type": "Series",
+  "genres": [
+   "thriller",
+   "mystery"
+  ],
+  "rating": 8.6,
+  "colors": [
+   "#3a3a2a",
+   "#121209"
+  ],
+  "font": "f-osw",
+  "motif": "finger",
+  "year": 2017
+ },
+ {
+  "id": "thebear",
+  "title": "The Bear",
+  "creator": "Christopher Storer",
+  "type": "Series",
+  "genres": [
+   "drama",
+   "comedy"
+  ],
+  "rating": 8.5,
+  "colors": [
+   "#2a4a6a",
+   "#0c1a28"
+  ],
+  "font": "f-dm",
+  "motif": "coffee",
+  "year": 2022
+ },
+ {
+  "id": "interstellar",
+  "title": "Interstellar",
+  "creator": "Christopher Nolan",
+  "type": "Movie",
+  "genres": [
+   "scifi",
+   "drama"
+  ],
+  "rating": 8.7,
+  "colors": [
+   "#0a0f1f",
+   "#2a3a5a"
+  ],
+  "font": "f-osw",
+  "motif": "planet",
+  "year": 2014
+ },
+ {
+  "id": "madmax",
+  "title": "Mad Max: Fury Road",
+  "creator": "George Miller",
+  "type": "Movie",
+  "genres": [
+   "action",
+   "scifi"
+  ],
+  "rating": 8.1,
+  "colors": [
+   "#e2782a",
+   "#5a1a08"
+  ],
+  "font": "f-osw",
+  "motif": "car",
+  "year": 2015
+ },
+ {
+  "id": "schitts",
+  "title": "Schitt's Creek",
+  "creator": "Dan & Eugene Levy",
+  "type": "Series",
+  "genres": [
+   "comedy"
+  ],
+  "rating": 8.5,
+  "colors": [
+   "#f2ece0",
+   "#c9b89a"
+  ],
+  "font": "f-ital",
+  "motif": "laugh",
+  "year": 2015
+ },
+ {
+  "id": "ourplanet",
+  "title": "Our Planet",
+  "creator": "Netflix",
+  "type": "Series",
+  "genres": [
+   "documentary",
+   "nonfiction"
+  ],
+  "rating": 9.3,
+  "colors": [
+   "#1f5a3a",
+   "#0a2a1a"
+  ],
+  "font": "f-dm",
+  "motif": "globe",
+  "year": 2019
+ },
+ {
+  "id": "octopus",
+  "title": "My Octopus Teacher",
+  "creator": "Pippa Ehrlich",
+  "type": "Movie",
+  "genres": [
+   "documentary",
+   "nonfiction"
+  ],
+  "rating": 8.1,
+  "colors": [
+   "#0c3a4a",
+   "#041820"
+  ],
+  "font": "f-serif",
+  "motif": "tear",
+  "year": 2020
+ },
+ {
+  "id": "succession",
+  "title": "Succession",
+  "creator": "Jesse Armstrong",
+  "type": "Series",
+  "genres": [
+   "drama"
+  ],
+  "rating": 8.8,
+  "colors": [
+   "#1a1a1a",
+   "#3a3020"
+  ],
+  "font": "f-osw",
+  "motif": "crown",
+  "year": 2018
+ },
+ {
+  "id": "topgun",
+  "title": "Top Gun: Maverick",
+  "creator": "Joseph Kosinski",
+  "type": "Movie",
+  "genres": [
+   "action"
+  ],
+  "rating": 8.2,
+  "colors": [
+   "#c87a3a",
+   "#3a2010"
+  ],
+  "font": "f-osw",
+  "motif": "bolt",
+  "year": 2022
+ },
+ {
+  "id": "arcane",
+  "title": "Arcane",
+  "creator": "Fortiche",
+  "type": "Series",
+  "genres": [
+   "fantasy",
+   "action"
+  ],
+  "rating": 9,
+  "colors": [
+   "#3a1a4a",
+   "#0f0a1a"
+  ],
+  "font": "f-dm",
+  "motif": "sparkle",
+  "year": 2021
+ },
+ {
+  "id": "hereditary",
+  "title": "Hereditary",
+  "creator": "Ari Aster",
+  "type": "Movie",
+  "genres": [
+   "horror",
+   "drama"
+  ],
+  "rating": 7.3,
+  "colors": [
+   "#3a2a1a",
+   "#0c0805"
+  ],
+  "font": "f-serif",
+  "motif": "house",
+  "year": 2018
+ },
+ {
+  "id": "normal-people-b",
+  "title": "Normal People",
+  "creator": "Sally Rooney",
+  "type": "Book",
+  "genres": [
+   "romance",
+   "drama"
+  ],
+  "rating": 3.9,
+  "colors": [
+   "#f9d6dc",
+   "#c85a7a"
+  ],
+  "font": "f-serif",
+  "motif": "rose",
+  "year": null
+ },
+ {
+  "id": "it-ends-with-us-b",
+  "title": "It Ends with Us",
+  "creator": "Colleen Hoover",
+  "type": "Book",
+  "genres": [
+   "romance",
+   "drama"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#efe2c8",
+   "#c8a97d"
+  ],
+  "font": "f-serif",
+  "motif": "rose",
+  "year": null
+ },
+ {
+  "id": "the-hating-game-b",
+  "title": "The Hating Game",
+  "creator": "Sally Thorne",
+  "type": "Book",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": 4,
+  "colors": [
+   "#f9d6dc",
+   "#c85a7a"
+  ],
+  "font": "f-dm",
+  "motif": "heart",
+  "year": null
+ },
+ {
+  "id": "red-white-royal-blue-b",
+  "title": "Red, White & Royal Blue",
+  "creator": "Casey McQuiston",
+  "type": "Book",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#cfe0e6",
+   "#7a9aa8"
+  ],
+  "font": "f-serif",
+  "motif": "heart",
+  "year": null
+ },
+ {
+  "id": "outlander-b",
+  "title": "Outlander",
+  "creator": "Diana Gabaldon",
+  "type": "Book",
+  "genres": [
+   "romance",
+   "fantasy"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#ffd9c9",
+   "#e0786a"
+  ],
+  "font": "f-serif",
+  "motif": "heart",
+  "year": null
+ },
+ {
+  "id": "jane-eyre-b",
+  "title": "Jane Eyre",
+  "creator": "Charlotte Brontë",
+  "type": "Book",
+  "genres": [
+   "romance",
+   "classics"
+  ],
+  "rating": 4.1,
+  "colors": [
+   "#cfe0e6",
+   "#7a9aa8"
+  ],
+  "font": "f-osw",
+  "motif": "heart",
+  "year": null
+ },
+ {
+  "id": "the-love-hypothesis-b",
+  "title": "The Love Hypothesis",
+  "creator": "Ali Hazelwood",
+  "type": "Book",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": 4.1,
+  "colors": [
+   "#cfe0e6",
+   "#7a9aa8"
+  ],
+  "font": "f-dm",
+  "motif": "rose",
+  "year": null
+ },
+ {
+  "id": "happy-place-b",
+  "title": "Happy Place",
+  "creator": "Emily Henry",
+  "type": "Book",
+  "genres": [
+   "romance"
+  ],
+  "rating": 4,
+  "colors": [
+   "#f6c6d2",
+   "#e17a98"
+  ],
+  "font": "f-serif",
+  "motif": "rose",
+  "year": null
+ },
+ {
+  "id": "persuasion-b",
+  "title": "Persuasion",
+  "creator": "Jane Austen",
+  "type": "Book",
+  "genres": [
+   "romance",
+   "classics"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#efe2c8",
+   "#c8a97d"
+  ],
+  "font": "f-serif",
+  "motif": "rose",
+  "year": null
+ },
+ {
+  "id": "people-we-meet-on-vacation-b",
+  "title": "People We Meet on Vacation",
+  "creator": "Emily Henry",
+  "type": "Book",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": 4.1,
+  "colors": [
+   "#6a1a2a",
+   "#2a0a12"
+  ],
+  "font": "f-osw",
+  "motif": "rose",
+  "year": null
+ },
+ {
+  "id": "the-da-vinci-code-b",
+  "title": "The Da Vinci Code",
+  "creator": "Dan Brown",
+  "type": "Book",
+  "genres": [
+   "thriller",
+   "mystery"
+  ],
+  "rating": 4,
+  "colors": [
+   "#2a3540",
+   "#0f141a"
+  ],
+  "font": "f-dm",
+  "motif": "eyeoff",
+  "year": null
+ },
+ {
+  "id": "the-girl-with-the-dragon-tattoo-b",
+  "title": "The Girl with the Dragon Tattoo",
+  "creator": "Stieg Larsson",
+  "type": "Book",
+  "genres": [
+   "thriller",
+   "mystery"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#2c2a1c",
+   "#0b0a07"
+  ],
+  "font": "f-serif",
+  "motif": "key",
+  "year": null
+ },
+ {
+  "id": "sharp-objects-b",
+  "title": "Sharp Objects",
+  "creator": "Gillian Flynn",
+  "type": "Book",
+  "genres": [
+   "thriller",
+   "horror"
+  ],
+  "rating": 4,
+  "colors": [
+   "#3a4a5a",
+   "#121a22"
+  ],
+  "font": "f-dm",
+  "motif": "finger",
+  "year": null
+ },
+ {
+  "id": "the-housemaid-b",
+  "title": "The Housemaid",
+  "creator": "Freida McFadden",
+  "type": "Book",
+  "genres": [
+   "thriller"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#c8a040",
+   "#3a2a10"
+  ],
+  "font": "f-dm",
+  "motif": "bolt",
+  "year": null
+ },
+ {
+  "id": "the-guest-list-b",
+  "title": "The Guest List",
+  "creator": "Lucy Foley",
+  "type": "Book",
+  "genres": [
+   "thriller",
+   "mystery"
+  ],
+  "rating": 3.9,
+  "colors": [
+   "#c8a040",
+   "#3a2a10"
+  ],
+  "font": "f-serif",
+  "motif": "finger",
+  "year": null
+ },
+ {
+  "id": "behind-closed-doors-b",
+  "title": "Behind Closed Doors",
+  "creator": "B.A. Paris",
+  "type": "Book",
+  "genres": [
+   "thriller"
+  ],
+  "rating": 4,
+  "colors": [
+   "#2c2a1c",
+   "#0b0a07"
+  ],
+  "font": "f-osw",
+  "motif": "key",
+  "year": null
+ },
+ {
+  "id": "the-silence-of-the-lambs-b",
+  "title": "The Silence of the Lambs",
+  "creator": "Thomas Harris",
+  "type": "Book",
+  "genres": [
+   "thriller",
+   "horror",
+   "classics"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#c8a040",
+   "#3a2a10"
+  ],
+  "font": "f-ital",
+  "motif": "bolt",
+  "year": null
+ },
+ {
+  "id": "the-bourne-identity-b",
+  "title": "The Bourne Identity",
+  "creator": "Robert Ludlum",
+  "type": "Book",
+  "genres": [
+   "thriller"
+  ],
+  "rating": 4,
+  "colors": [
+   "#2a3540",
+   "#0f141a"
+  ],
+  "font": "f-ital",
+  "motif": "finger",
+  "year": null
+ },
+ {
+  "id": "none-of-this-is-true-b",
+  "title": "None of This Is True",
+  "creator": "Lisa Jewell",
+  "type": "Book",
+  "genres": [
+   "thriller"
+  ],
+  "rating": 4.1,
+  "colors": [
+   "#3a4a5a",
+   "#121a22"
+  ],
+  "font": "f-ital",
+  "motif": "finger",
+  "year": null
+ },
+ {
+  "id": "the-shining-b",
+  "title": "The Shining",
+  "creator": "Stephen King",
+  "type": "Book",
+  "genres": [
+   "horror",
+   "classics"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#2a1a1a",
+   "#000000"
+  ],
+  "font": "f-osw",
+  "motif": "house",
+  "year": null
+ },
+ {
+  "id": "pet-sematary-b",
+  "title": "Pet Sematary",
+  "creator": "Stephen King",
+  "type": "Book",
+  "genres": [
+   "horror"
+  ],
+  "rating": 4,
+  "colors": [
+   "#1d2a33",
+   "#0b1115"
+  ],
+  "font": "f-serif",
+  "motif": "moon",
+  "year": null
+ },
+ {
+  "id": "carrie-b",
+  "title": "Carrie",
+  "creator": "Stephen King",
+  "type": "Book",
+  "genres": [
+   "horror"
+  ],
+  "rating": 4,
+  "colors": [
+   "#2a1a1a",
+   "#000000"
+  ],
+  "font": "f-serif",
+  "motif": "house",
+  "year": null
+ },
+ {
+  "id": "rosemary-s-baby-b",
+  "title": "Rosemary's Baby",
+  "creator": "Ira Levin",
+  "type": "Book",
+  "genres": [
+   "horror",
+   "classics"
+  ],
+  "rating": 4,
+  "colors": [
+   "#1d2a33",
+   "#0b1115"
+  ],
+  "font": "f-dm",
+  "motif": "moon",
+  "year": null
+ },
+ {
+  "id": "coraline-b",
+  "title": "Coraline",
+  "creator": "Neil Gaiman",
+  "type": "Book",
+  "genres": [
+   "horror",
+   "fantasy"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#1d2a33",
+   "#0b1115"
+  ],
+  "font": "f-dm",
+  "motif": "house",
+  "year": null
+ },
+ {
+  "id": "the-turn-of-the-screw-b",
+  "title": "The Turn of the Screw",
+  "creator": "Henry James",
+  "type": "Book",
+  "genres": [
+   "horror",
+   "classics"
+  ],
+  "rating": 3.6,
+  "colors": [
+   "#3a2a1a",
+   "#0c0805"
+  ],
+  "font": "f-ital",
+  "motif": "moon",
+  "year": null
+ },
+ {
+  "id": "hell-house-b",
+  "title": "Hell House",
+  "creator": "Richard Matheson",
+  "type": "Book",
+  "genres": [
+   "horror"
+  ],
+  "rating": 3.9,
+  "colors": [
+   "#1d2a33",
+   "#0b1115"
+  ],
+  "font": "f-ital",
+  "motif": "ghost",
+  "year": null
+ },
+ {
+  "id": "ninth-house-b",
+  "title": "Ninth House",
+  "creator": "Leigh Bardugo",
+  "type": "Book",
+  "genres": [
+   "horror",
+   "fantasy"
+  ],
+  "rating": 4,
+  "colors": [
+   "#151515",
+   "#2b0b0b"
+  ],
+  "font": "f-serif",
+  "motif": "house",
+  "year": null
+ },
+ {
+  "id": "house-of-leaves-b",
+  "title": "House of Leaves",
+  "creator": "Mark Z. Danielewski",
+  "type": "Book",
+  "genres": [
+   "horror"
+  ],
+  "rating": 4.1,
+  "colors": [
+   "#151515",
+   "#2b0b0b"
+  ],
+  "font": "f-serif",
+  "motif": "moon",
+  "year": null
+ },
+ {
+  "id": "murder-on-the-orient-express-b",
+  "title": "Murder on the Orient Express",
+  "creator": "Agatha Christie",
+  "type": "Book",
+  "genres": [
+   "mystery",
+   "classics"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#2b2b2b",
+   "#5a1a1a"
+  ],
+  "font": "f-dm",
+  "motif": "search",
+  "year": null
+ },
+ {
+  "id": "the-secret-history-b",
+  "title": "The Secret History",
+  "creator": "Donna Tartt",
+  "type": "Book",
+  "genres": [
+   "mystery",
+   "drama"
+  ],
+  "rating": 4.1,
+  "colors": [
+   "#3a2c38",
+   "#140f15"
+  ],
+  "font": "f-dm",
+  "motif": "key",
+  "year": null
+ },
+ {
+  "id": "big-little-lies-b",
+  "title": "Big Little Lies",
+  "creator": "Liane Moriarty",
+  "type": "Book",
+  "genres": [
+   "mystery",
+   "drama"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#3a2c38",
+   "#140f15"
+  ],
+  "font": "f-osw",
+  "motif": "search",
+  "year": null
+ },
+ {
+  "id": "a-good-girl-s-guide-to-murder-b",
+  "title": "A Good Girl's Guide to Murder",
+  "creator": "Holly Jackson",
+  "type": "Book",
+  "genres": [
+   "mystery",
+   "thriller"
+  ],
+  "rating": 4.4,
+  "colors": [
+   "#2b2b2b",
+   "#5a1a1a"
+  ],
+  "font": "f-osw",
+  "motif": "search",
+  "year": null
+ },
+ {
+  "id": "the-cuckoo-s-calling-b",
+  "title": "The Cuckoo's Calling",
+  "creator": "Robert Galbraith",
+  "type": "Book",
+  "genres": [
+   "mystery"
+  ],
+  "rating": 4,
+  "colors": [
+   "#3a2c38",
+   "#140f15"
+  ],
+  "font": "f-serif",
+  "motif": "search",
+  "year": null
+ },
+ {
+  "id": "in-the-woods-b",
+  "title": "In the Woods",
+  "creator": "Tana French",
+  "type": "Book",
+  "genres": [
+   "mystery"
+  ],
+  "rating": 3.9,
+  "colors": [
+   "#f2c94c",
+   "#c6862b"
+  ],
+  "font": "f-ital",
+  "motif": "search",
+  "year": null
+ },
+ {
+  "id": "the-seven-deaths-of-evelyn-hardcastle-b",
+  "title": "The Seven Deaths of Evelyn Hardcastle",
+  "creator": "Stuart Turton",
+  "type": "Book",
+  "genres": [
+   "mystery",
+   "fantasy"
+  ],
+  "rating": 4,
+  "colors": [
+   "#2b2b2b",
+   "#5a1a1a"
+  ],
+  "font": "f-ital",
+  "motif": "key",
+  "year": null
+ },
+ {
+  "id": "the-murder-of-roger-ackroyd-b",
+  "title": "The Murder of Roger Ackroyd",
+  "creator": "Agatha Christie",
+  "type": "Book",
+  "genres": [
+   "mystery",
+   "classics"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#2a3036",
+   "#0c0f12"
+  ],
+  "font": "f-serif",
+  "motif": "search",
+  "year": null
+ },
+ {
+  "id": "harry-potter-and-the-sorcerer-s-stone-b",
+  "title": "Harry Potter and the Sorcerer's Stone",
+  "creator": "J.K. Rowling",
+  "type": "Book",
+  "genres": [
+   "fantasy",
+   "classics"
+  ],
+  "rating": 4.8,
+  "colors": [
+   "#1a2a4a",
+   "#4a1a5a"
+  ],
+  "font": "f-serif",
+  "motif": "crown",
+  "year": null
+ },
+ {
+  "id": "six-of-crows-b",
+  "title": "Six of Crows",
+  "creator": "Leigh Bardugo",
+  "type": "Book",
+  "genres": [
+   "fantasy"
+  ],
+  "rating": 4.5,
+  "colors": [
+   "#1a2a4a",
+   "#4a1a5a"
+  ],
+  "font": "f-dm",
+  "motif": "sparkle",
+  "year": null
+ },
+ {
+  "id": "the-way-of-kings-b",
+  "title": "The Way of Kings",
+  "creator": "Brandon Sanderson",
+  "type": "Book",
+  "genres": [
+   "fantasy"
+  ],
+  "rating": 4.7,
+  "colors": [
+   "#2c4a2a",
+   "#14240f"
+  ],
+  "font": "f-dm",
+  "motif": "crown",
+  "year": null
+ },
+ {
+  "id": "mistborn-b",
+  "title": "Mistborn",
+  "creator": "Brandon Sanderson",
+  "type": "Book",
+  "genres": [
+   "fantasy"
+  ],
+  "rating": 4.5,
+  "colors": [
+   "#3a1a4a",
+   "#0f0a1a"
+  ],
+  "font": "f-osw",
+  "motif": "star",
+  "year": null
+ },
+ {
+  "id": "fourth-wing-b",
+  "title": "Fourth Wing",
+  "creator": "Rebecca Yarros",
+  "type": "Book",
+  "genres": [
+   "fantasy",
+   "romance"
+  ],
+  "rating": 4.4,
+  "colors": [
+   "#1b1b22",
+   "#5a0e18"
+  ],
+  "font": "f-ital",
+  "motif": "sparkle",
+  "year": null
+ },
+ {
+  "id": "the-priory-of-the-orange-tree-b",
+  "title": "The Priory of the Orange Tree",
+  "creator": "Samantha Shannon",
+  "type": "Book",
+  "genres": [
+   "fantasy"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#d8a040",
+   "#7a3a10"
+  ],
+  "font": "f-dm",
+  "motif": "crown",
+  "year": null
+ },
+ {
+  "id": "a-wizard-of-earthsea-b",
+  "title": "A Wizard of Earthsea",
+  "creator": "Ursula K. Le Guin",
+  "type": "Book",
+  "genres": [
+   "fantasy",
+   "classics"
+  ],
+  "rating": 4.1,
+  "colors": [
+   "#1b1b22",
+   "#5a0e18"
+  ],
+  "font": "f-serif",
+  "motif": "star",
+  "year": null
+ },
+ {
+  "id": "the-lord-of-the-rings-b",
+  "title": "The Lord of the Rings",
+  "creator": "J.R.R. Tolkien",
+  "type": "Book",
+  "genres": [
+   "fantasy",
+   "classics"
+  ],
+  "rating": 4.8,
+  "colors": [
+   "#1a2a4a",
+   "#4a1a5a"
+  ],
+  "font": "f-serif",
+  "motif": "compass",
+  "year": null
+ },
+ {
+  "id": "howl-s-moving-castle-b",
+  "title": "Howl's Moving Castle",
+  "creator": "Diana Wynne Jones",
+  "type": "Book",
+  "genres": [
+   "fantasy",
+   "romance"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#1a2a4a",
+   "#4a1a5a"
+  ],
+  "font": "f-dm",
+  "motif": "sparkle",
+  "year": null
+ },
+ {
+  "id": "1984-b",
+  "title": "1984",
+  "creator": "George Orwell",
+  "type": "Book",
+  "genres": [
+   "scifi",
+   "classics"
+  ],
+  "rating": 4.4,
+  "colors": [
+   "#1f8a9a",
+   "#0a2a3a"
+  ],
+  "font": "f-osw",
+  "motif": "planet",
+  "year": null
+ },
+ {
+  "id": "brave-new-world-b",
+  "title": "Brave New World",
+  "creator": "Aldous Huxley",
+  "type": "Book",
+  "genres": [
+   "scifi",
+   "classics"
+  ],
+  "rating": 4,
+  "colors": [
+   "#0f2340",
+   "#05080f"
+  ],
+  "font": "f-osw",
+  "motif": "planet",
+  "year": null
+ },
+ {
+  "id": "the-hitchhiker-s-guide-to-the-galaxy-b",
+  "title": "The Hitchhiker's Guide to the Galaxy",
+  "creator": "Douglas Adams",
+  "type": "Book",
+  "genres": [
+   "scifi",
+   "comedy"
+  ],
+  "rating": 4.5,
+  "colors": [
+   "#3a1a4a",
+   "#0a1a2a"
+  ],
+  "font": "f-serif",
+  "motif": "bolt",
+  "year": null
+ },
+ {
+  "id": "neuromancer-b",
+  "title": "Neuromancer",
+  "creator": "William Gibson",
+  "type": "Book",
+  "genres": [
+   "scifi"
+  ],
+  "rating": 4,
+  "colors": [
+   "#3a1a4a",
+   "#0a1a2a"
+  ],
+  "font": "f-ital",
+  "motif": "bolt",
+  "year": null
+ },
+ {
+  "id": "the-three-body-problem-b",
+  "title": "The Three-Body Problem",
+  "creator": "Liu Cixin",
+  "type": "Book",
+  "genres": [
+   "scifi"
+  ],
+  "rating": 4.1,
+  "colors": [
+   "#e09a3e",
+   "#7a3510"
+  ],
+  "font": "f-ital",
+  "motif": "planet",
+  "year": null
+ },
+ {
+  "id": "never-let-me-go-b",
+  "title": "Never Let Me Go",
+  "creator": "Kazuo Ishiguro",
+  "type": "Book",
+  "genres": [
+   "scifi",
+   "drama"
+  ],
+  "rating": 4,
+  "colors": [
+   "#0f2340",
+   "#05080f"
+  ],
+  "font": "f-osw",
+  "motif": "planet",
+  "year": null
+ },
+ {
+  "id": "station-eleven-b",
+  "title": "Station Eleven",
+  "creator": "Emily St. John Mandel",
+  "type": "Book",
+  "genres": [
+   "scifi",
+   "drama"
+  ],
+  "rating": 4.1,
+  "colors": [
+   "#1f8a9a",
+   "#0a2a3a"
+  ],
+  "font": "f-dm",
+  "motif": "bolt",
+  "year": null
+ },
+ {
+  "id": "the-left-hand-of-darkness-b",
+  "title": "The Left Hand of Darkness",
+  "creator": "Ursula K. Le Guin",
+  "type": "Book",
+  "genres": [
+   "scifi",
+   "classics"
+  ],
+  "rating": 4.1,
+  "colors": [
+   "#3a1a4a",
+   "#0a1a2a"
+  ],
+  "font": "f-ital",
+  "motif": "planet",
+  "year": null
+ },
+ {
+  "id": "recursion-b",
+  "title": "Recursion",
+  "creator": "Blake Crouch",
+  "type": "Book",
+  "genres": [
+   "scifi",
+   "thriller"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#1f8a9a",
+   "#0a2a3a"
+  ],
+  "font": "f-serif",
+  "motif": "bolt",
+  "year": null
+ },
+ {
+  "id": "dark-matter-b",
+  "title": "Dark Matter",
+  "creator": "Blake Crouch",
+  "type": "Book",
+  "genres": [
+   "scifi",
+   "thriller"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#0a0f1f",
+   "#2a3a5a"
+  ],
+  "font": "f-ital",
+  "motif": "planet",
+  "year": null
+ },
+ {
+  "id": "little-women-b",
+  "title": "Little Women",
+  "creator": "Louisa May Alcott",
+  "type": "Book",
+  "genres": [
+   "drama",
+   "classics"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#1f4d33",
+   "#0d2b1c"
+  ],
+  "font": "f-serif",
+  "motif": "tear",
+  "year": null
+ },
+ {
+  "id": "a-thousand-splendid-suns-b",
+  "title": "A Thousand Splendid Suns",
+  "creator": "Khaled Hosseini",
+  "type": "Book",
+  "genres": [
+   "drama"
+  ],
+  "rating": 4.5,
+  "colors": [
+   "#2a4a6a",
+   "#0c1a28"
+  ],
+  "font": "f-ital",
+  "motif": "mask",
+  "year": null
+ },
+ {
+  "id": "where-the-crawdads-sing-b",
+  "title": "Where the Crawdads Sing",
+  "creator": "Delia Owens",
+  "type": "Book",
+  "genres": [
+   "drama",
+   "mystery"
+  ],
+  "rating": 4.4,
+  "colors": [
+   "#7a2a1a",
+   "#2a0c08"
+  ],
+  "font": "f-osw",
+  "motif": "mask",
+  "year": null
+ },
+ {
+  "id": "the-midnight-library-b",
+  "title": "The Midnight Library",
+  "creator": "Matt Haig",
+  "type": "Book",
+  "genres": [
+   "drama",
+   "fantasy"
+  ],
+  "rating": 4.1,
+  "colors": [
+   "#2a4a6a",
+   "#0c1a28"
+  ],
+  "font": "f-serif",
+  "motif": "tear",
+  "year": null
+ },
+ {
+  "id": "tomorrow-and-tomorrow-and-tomorrow-b",
+  "title": "Tomorrow, and Tomorrow, and Tomorrow",
+  "creator": "Gabrielle Zevin",
+  "type": "Book",
+  "genres": [
+   "drama"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#e9e4da",
+   "#a7b0a8"
+  ],
+  "font": "f-osw",
+  "motif": "crown",
+  "year": null
+ },
+ {
+  "id": "the-god-of-small-things-b",
+  "title": "The God of Small Things",
+  "creator": "Arundhati Roy",
+  "type": "Book",
+  "genres": [
+   "drama",
+   "classics"
+  ],
+  "rating": 4,
+  "colors": [
+   "#e9e4da",
+   "#a7b0a8"
+  ],
+  "font": "f-osw",
+  "motif": "mask",
+  "year": null
+ },
+ {
+  "id": "the-great-gatsby-b",
+  "title": "The Great Gatsby",
+  "creator": "F. Scott Fitzgerald",
+  "type": "Book",
+  "genres": [
+   "classics",
+   "drama"
+  ],
+  "rating": 4,
+  "colors": [
+   "#1e3a2a",
+   "#0a1a10"
+  ],
+  "font": "f-dm",
+  "motif": "book",
+  "year": null
+ },
+ {
+  "id": "to-kill-a-mockingbird-b",
+  "title": "To Kill a Mockingbird",
+  "creator": "Harper Lee",
+  "type": "Book",
+  "genres": [
+   "classics",
+   "drama"
+  ],
+  "rating": 4.6,
+  "colors": [
+   "#5a1420",
+   "#1a080a"
+  ],
+  "font": "f-osw",
+  "motif": "rose",
+  "year": null
+ },
+ {
+  "id": "wuthering-heights-b",
+  "title": "Wuthering Heights",
+  "creator": "Emily Brontë",
+  "type": "Book",
+  "genres": [
+   "classics",
+   "romance"
+  ],
+  "rating": 3.9,
+  "colors": [
+   "#efe2c8",
+   "#c8a97d"
+  ],
+  "font": "f-ital",
+  "motif": "crown",
+  "year": null
+ },
+ {
+  "id": "crime-and-punishment-b",
+  "title": "Crime and Punishment",
+  "creator": "Fyodor Dostoevsky",
+  "type": "Book",
+  "genres": [
+   "classics",
+   "drama"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#1e3a2a",
+   "#0a1a10"
+  ],
+  "font": "f-osw",
+  "motif": "crown",
+  "year": null
+ },
+ {
+  "id": "the-psychology-of-money-b",
+  "title": "The Psychology of Money",
+  "creator": "Morgan Housel",
+  "type": "Book",
+  "genres": [
+   "nonfiction"
+  ],
+  "rating": 4.5,
+  "colors": [
+   "#2f6f68",
+   "#123a36"
+  ],
+  "font": "f-dm",
+  "motif": "globe",
+  "year": null
+ },
+ {
+  "id": "born-a-crime-b",
+  "title": "Born a Crime",
+  "creator": "Trevor Noah",
+  "type": "Book",
+  "genres": [
+   "nonfiction",
+   "comedy"
+  ],
+  "rating": 4.7,
+  "colors": [
+   "#f4efe6",
+   "#d8cbb3"
+  ],
+  "font": "f-ital",
+  "motif": "star",
+  "year": null
+ },
+ {
+  "id": "ikigai-b",
+  "title": "Ikigai",
+  "creator": "Héctor García",
+  "type": "Book",
+  "genres": [
+   "nonfiction"
+  ],
+  "rating": 4,
+  "colors": [
+   "#e8e0d4",
+   "#b0a090"
+  ],
+  "font": "f-osw",
+  "motif": "book",
+  "year": null
+ },
+ {
+  "id": "man-s-search-for-meaning-b",
+  "title": "Man's Search for Meaning",
+  "creator": "Viktor E. Frankl",
+  "type": "Book",
+  "genres": [
+   "nonfiction",
+   "classics"
+  ],
+  "rating": 4.6,
+  "colors": [
+   "#e8e0d4",
+   "#b0a090"
+  ],
+  "font": "f-osw",
+  "motif": "star",
+  "year": null
+ },
+ {
+  "id": "outliers-b",
+  "title": "Outliers",
+  "creator": "Malcolm Gladwell",
+  "type": "Book",
+  "genres": [
+   "nonfiction"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#efe6d3",
+   "#cbb894"
+  ],
+  "font": "f-serif",
+  "motif": "brain",
+  "year": null
+ },
+ {
+  "id": "the-diary-of-a-young-girl-b",
+  "title": "The Diary of a Young Girl",
+  "creator": "Anne Frank",
+  "type": "Book",
+  "genres": [
+   "nonfiction",
+   "classics"
+  ],
+  "rating": 4.6,
+  "colors": [
+   "#f4efe6",
+   "#d8cbb3"
+  ],
+  "font": "f-dm",
+  "motif": "star",
+  "year": null
+ },
+ {
+  "id": "wings-of-fire-b",
+  "title": "Wings of Fire",
+  "creator": "A.P.J. Abdul Kalam",
+  "type": "Book",
+  "genres": [
+   "nonfiction"
+  ],
+  "rating": 4.6,
+  "colors": [
+   "#e8e0d4",
+   "#b0a090"
+  ],
+  "font": "f-serif",
+  "motif": "star",
+  "year": null
+ },
+ {
+  "id": "deep-work-b",
+  "title": "Deep Work",
+  "creator": "Cal Newport",
+  "type": "Book",
+  "genres": [
+   "nonfiction"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#e8e0d4",
+   "#b0a090"
+  ],
+  "font": "f-serif",
+  "motif": "star",
+  "year": null
+ },
+ {
+  "id": "i-know-why-the-caged-bird-sings-b",
+  "title": "I Know Why the Caged Bird Sings",
+  "creator": "Maya Angelou",
+  "type": "Book",
+  "genres": [
+   "nonfiction",
+   "classics"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#efe6d3",
+   "#cbb894"
+  ],
+  "font": "f-dm",
+  "motif": "book",
+  "year": null
+ },
+ {
+  "id": "into-the-wild-b",
+  "title": "Into the Wild",
+  "creator": "Jon Krakauer",
+  "type": "Book",
+  "genres": [
+   "nonfiction"
+  ],
+  "rating": 4,
+  "colors": [
+   "#e8e0d4",
+   "#b0a090"
+  ],
+  "font": "f-osw",
+  "motif": "book",
+  "year": null
+ },
+ {
+  "id": "bridget-jones-s-diary-b",
+  "title": "Bridget Jones's Diary",
+  "creator": "Helen Fielding",
+  "type": "Book",
+  "genres": [
+   "comedy",
+   "romance"
+  ],
+  "rating": 3.8,
+  "colors": [
+   "#7fc6c9",
+   "#f2a7a0"
+  ],
+  "font": "f-ital",
+  "motif": "coffee",
+  "year": null
+ },
+ {
+  "id": "a-man-called-ove-b",
+  "title": "A Man Called Ove",
+  "creator": "Fredrik Backman",
+  "type": "Book",
+  "genres": [
+   "comedy",
+   "drama"
+  ],
+  "rating": 4.4,
+  "colors": [
+   "#f2c94c",
+   "#c6862b"
+  ],
+  "font": "f-ital",
+  "motif": "laugh",
+  "year": null
+ },
+ {
+  "id": "eleanor-oliphant-is-completely-fine-b",
+  "title": "Eleanor Oliphant Is Completely Fine",
+  "creator": "Gail Honeyman",
+  "type": "Book",
+  "genres": [
+   "comedy",
+   "drama"
+  ],
+  "rating": 4.3,
+  "colors": [
+   "#f2c94c",
+   "#c6862b"
+  ],
+  "font": "f-serif",
+  "motif": "coffee",
+  "year": null
+ },
+ {
+  "id": "three-men-in-a-boat-b",
+  "title": "Three Men in a Boat",
+  "creator": "Jerome K. Jerome",
+  "type": "Book",
+  "genres": [
+   "comedy",
+   "classics"
+  ],
+  "rating": 3.9,
+  "colors": [
+   "#7fc6c9",
+   "#f2a7a0"
+  ],
+  "font": "f-ital",
+  "motif": "coffee",
+  "year": null
+ },
+ {
+  "id": "anxious-people-b",
+  "title": "Anxious People",
+  "creator": "Fredrik Backman",
+  "type": "Book",
+  "genres": [
+   "comedy",
+   "drama"
+  ],
+  "rating": 4.2,
+  "colors": [
+   "#e85a4f",
+   "#a8302a"
+  ],
+  "font": "f-ital",
+  "motif": "laugh",
+  "year": null
+ },
+ {
+  "id": "crazy-rich-asians-b",
+  "title": "Crazy Rich Asians",
+  "creator": "Kevin Kwan",
+  "type": "Book",
+  "genres": [
+   "comedy",
+   "romance"
+  ],
+  "rating": 3.9,
+  "colors": [
+   "#ffd08a",
+   "#f2a878"
+  ],
+  "font": "f-serif",
+  "motif": "heart",
+  "year": null
+ },
+ {
+  "id": "yes-please-b",
+  "title": "Yes Please",
+  "creator": "Amy Poehler",
+  "type": "Book",
+  "genres": [
+   "comedy",
+   "nonfiction"
+  ],
+  "rating": 3.9,
+  "colors": [
+   "#f2c94c",
+   "#c6862b"
+  ],
+  "font": "f-ital",
+  "motif": "heart",
+  "year": null
+ },
+ {
+  "id": "la-la-land-m",
+  "title": "La La Land",
+  "creator": "Damien Chazelle",
+  "type": "Movie",
+  "genres": [
+   "romance",
+   "drama"
+  ],
+  "rating": 8,
+  "colors": [
+   "#f9d6dc",
+   "#c85a7a"
+  ],
+  "font": "f-ital",
+  "motif": "heart",
+  "year": 2016
+ },
+ {
+  "id": "about-time-m",
+  "title": "About Time",
+  "creator": "Richard Curtis",
+  "type": "Movie",
+  "genres": [
+   "romance",
+   "comedy",
+   "fantasy"
+  ],
+  "rating": 7.8,
+  "colors": [
+   "#cfe0e6",
+   "#7a9aa8"
+  ],
+  "font": "f-serif",
+  "motif": "rose",
+  "year": 2013
+ },
+ {
+  "id": "bridgerton-s",
+  "title": "Bridgerton",
+  "creator": "Shondaland",
+  "type": "Series",
+  "genres": [
+   "romance",
+   "drama"
+  ],
+  "rating": 7.3,
+  "colors": [
+   "#cfe0e6",
+   "#7a9aa8"
+  ],
+  "font": "f-serif",
+  "motif": "rose",
+  "year": null
+ },
+ {
+  "id": "normal-people-s",
+  "title": "Normal People",
+  "creator": "Lenny Abrahamson",
+  "type": "Series",
+  "genres": [
+   "romance",
+   "drama"
+  ],
+  "rating": 8.3,
+  "colors": [
+   "#f6c6d2",
+   "#e17a98"
+  ],
+  "font": "f-osw",
+  "motif": "rose",
+  "year": 2020
+ },
+ {
+  "id": "love-actually-m",
+  "title": "Love Actually",
+  "creator": "Richard Curtis",
+  "type": "Movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": 7.6,
+  "colors": [
+   "#6a1a2a",
+   "#2a0a12"
+  ],
+  "font": "f-dm",
+  "motif": "rose",
+  "year": 2003
+ },
+ {
+  "id": "the-notebook-m",
+  "title": "The Notebook",
+  "creator": "Nick Cassavetes",
+  "type": "Movie",
+  "genres": [
+   "romance",
+   "drama"
+  ],
+  "rating": 7.8,
+  "colors": [
+   "#cfe0e6",
+   "#7a9aa8"
+  ],
+  "font": "f-ital",
+  "motif": "rose",
+  "year": 2004
+ },
+ {
+  "id": "10-things-i-hate-about-you-m",
+  "title": "10 Things I Hate About You",
+  "creator": "Gil Junger",
+  "type": "Movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": 7.4,
+  "colors": [
+   "#f9d6dc",
+   "#c85a7a"
+  ],
+  "font": "f-ital",
+  "motif": "rose",
+  "year": null
+ },
+ {
+  "id": "when-harry-met-sally-m",
+  "title": "When Harry Met Sally...",
+  "creator": "Rob Reiner",
+  "type": "Movie",
+  "genres": [
+   "romance",
+   "comedy",
+   "classics"
+  ],
+  "rating": 7.7,
+  "colors": [
+   "#6a1a2a",
+   "#2a0a12"
+  ],
+  "font": "f-serif",
+  "motif": "rose",
+  "year": null
+ },
+ {
+  "id": "past-lives-m",
+  "title": "Past Lives",
+  "creator": "Celine Song",
+  "type": "Movie",
+  "genres": [
+   "romance",
+   "drama"
+  ],
+  "rating": 7.8,
+  "colors": [
+   "#ffd9c9",
+   "#e0786a"
+  ],
+  "font": "f-dm",
+  "motif": "heart",
+  "year": 2023
+ },
+ {
+  "id": "xo-kitty-s",
+  "title": "XO, Kitty",
+  "creator": "Jenny Han",
+  "type": "Series",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": 6.4,
+  "colors": [
+   "#f6c6d2",
+   "#e17a98"
+  ],
+  "font": "f-dm",
+  "motif": "rose",
+  "year": null
+ },
+ {
+  "id": "never-have-i-ever-s",
+  "title": "Never Have I Ever",
+  "creator": "Mindy Kaling",
+  "type": "Series",
+  "genres": [
+   "comedy",
+   "romance"
+  ],
+  "rating": 7.9,
+  "colors": [
+   "#e85a4f",
+   "#a8302a"
+  ],
+  "font": "f-serif",
+  "motif": "laugh",
+  "year": null
+ },
+ {
+  "id": "before-sunset-m",
+  "title": "Before Sunset",
+  "creator": "Richard Linklater",
+  "type": "Movie",
+  "genres": [
+   "romance",
+   "drama"
+  ],
+  "rating": 8.1,
+  "colors": [
+   "#6a1a2a",
+   "#2a0a12"
+  ],
+  "font": "f-ital",
+  "motif": "heart",
+  "year": 2004
+ },
+ {
+  "id": "dilwale-dulhania-le-jayenge-m",
+  "title": "Dilwale Dulhania Le Jayenge",
+  "creator": "Aditya Chopra",
+  "type": "Movie",
+  "genres": [
+   "romance",
+   "drama",
+   "classics"
+  ],
+  "rating": 8,
+  "colors": [
+   "#cfe0e6",
+   "#7a9aa8"
+  ],
+  "font": "f-ital",
+  "motif": "heart",
+  "year": null
+ },
+ {
+  "id": "jab-we-met-m",
+  "title": "Jab We Met",
+  "creator": "Imtiaz Ali",
+  "type": "Movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": 7.9,
+  "colors": [
+   "#f9d6dc",
+   "#c85a7a"
+  ],
+  "font": "f-serif",
+  "motif": "rose",
+  "year": null
+ },
+ {
+  "id": "parasite-m",
+  "title": "Parasite",
+  "creator": "Bong Joon-ho",
+  "type": "Movie",
+  "genres": [
+   "thriller",
+   "drama",
+   "comedy"
+  ],
+  "rating": 8.5,
+  "colors": [
+   "#1a1a1a",
+   "#3a0a10"
+  ],
+  "font": "f-ital",
+  "motif": "finger",
+  "year": 2019
+ },
+ {
+  "id": "se7en-m",
+  "title": "Se7en",
+  "creator": "David Fincher",
+  "type": "Movie",
+  "genres": [
+   "thriller",
+   "mystery"
+  ],
+  "rating": 8.6,
+  "colors": [
+   "#3a4a5a",
+   "#121a22"
+  ],
+  "font": "f-serif",
+  "motif": "bolt",
+  "year": 1995
+ },
+ {
+  "id": "prisoners-m",
+  "title": "Prisoners",
+  "creator": "Denis Villeneuve",
+  "type": "Movie",
+  "genres": [
+   "thriller",
+   "mystery"
+  ],
+  "rating": 8.1,
+  "colors": [
+   "#1a1a1a",
+   "#3a0a10"
+  ],
+  "font": "f-ital",
+  "motif": "eyeoff",
+  "year": 2013
+ },
+ {
+  "id": "breaking-bad-s",
+  "title": "Breaking Bad",
+  "creator": "Vince Gilligan",
+  "type": "Series",
+  "genres": [
+   "thriller",
+   "drama"
+  ],
+  "rating": 9.5,
+  "colors": [
+   "#2c2a1c",
+   "#0b0a07"
+  ],
+  "font": "f-serif",
+  "motif": "key",
+  "year": null
+ },
+ {
+  "id": "squid-game-s",
+  "title": "Squid Game",
+  "creator": "Hwang Dong-hyuk",
+  "type": "Series",
+  "genres": [
+   "thriller",
+   "drama"
+  ],
+  "rating": 8,
+  "colors": [
+   "#c8a040",
+   "#3a2a10"
+  ],
+  "font": "f-dm",
+  "motif": "eyeoff",
+  "year": null
+ },
+ {
+  "id": "money-heist-s",
+  "title": "Money Heist",
+  "creator": "Álex Pina",
+  "type": "Series",
+  "genres": [
+   "thriller",
+   "action"
+  ],
+  "rating": 8.2,
+  "colors": [
+   "#3a4a5a",
+   "#121a22"
+  ],
+  "font": "f-dm",
+  "motif": "finger",
+  "year": null
+ },
+ {
+  "id": "killing-eve-s",
+  "title": "Killing Eve",
+  "creator": "Phoebe Waller-Bridge",
+  "type": "Series",
+  "genres": [
+   "thriller",
+   "comedy"
+  ],
+  "rating": 8.2,
+  "colors": [
+   "#2a3540",
+   "#0f141a"
+  ],
+  "font": "f-serif",
+  "motif": "finger",
+  "year": null
+ },
+ {
+  "id": "you-s",
+  "title": "You",
+  "creator": "Greg Berlanti",
+  "type": "Series",
+  "genres": [
+   "thriller",
+   "romance"
+  ],
+  "rating": 7.7,
+  "colors": [
+   "#3a4a5a",
+   "#121a22"
+  ],
+  "font": "f-ital",
+  "motif": "finger",
+  "year": 2018
+ },
+ {
+  "id": "sacred-games-s",
+  "title": "Sacred Games",
+  "creator": "Vikramaditya Motwane",
+  "type": "Series",
+  "genres": [
+   "thriller",
+   "drama"
+  ],
+  "rating": 8.5,
+  "colors": [
+   "#3a4a5a",
+   "#121a22"
+  ],
+  "font": "f-dm",
+  "motif": "eyeoff",
+  "year": null
+ },
+ {
+  "id": "shutter-island-m",
+  "title": "Shutter Island",
+  "creator": "Martin Scorsese",
+  "type": "Movie",
+  "genres": [
+   "thriller",
+   "mystery"
+  ],
+  "rating": 8.2,
+  "colors": [
+   "#2c2a1c",
+   "#0b0a07"
+  ],
+  "font": "f-ital",
+  "motif": "bolt",
+  "year": 2010
+ },
+ {
+  "id": "andhadhun-m",
+  "title": "Andhadhun",
+  "creator": "Sriram Raghavan",
+  "type": "Movie",
+  "genres": [
+   "thriller",
+   "comedy"
+  ],
+  "rating": 8.2,
+  "colors": [
+   "#1a1a1a",
+   "#3a0a10"
+  ],
+  "font": "f-serif",
+  "motif": "finger",
+  "year": null
+ },
+ {
+  "id": "inception-m",
+  "title": "Inception",
+  "creator": "Christopher Nolan",
+  "type": "Movie",
+  "genres": [
+   "scifi",
+   "thriller",
+   "action"
+  ],
+  "rating": 8.8,
+  "colors": [
+   "#0f2340",
+   "#05080f"
+  ],
+  "font": "f-osw",
+  "motif": "star",
+  "year": 2010
+ },
+ {
+  "id": "drishyam-m",
+  "title": "Drishyam",
+  "creator": "Nishikant Kamat",
+  "type": "Movie",
+  "genres": [
+   "thriller",
+   "mystery",
+   "drama"
+  ],
+  "rating": 8.2,
+  "colors": [
+   "#2a3540",
+   "#0f141a"
+  ],
+  "font": "f-osw",
+  "motif": "bolt",
+  "year": 2015
+ },
+ {
+  "id": "the-silence-of-the-lambs-m",
+  "title": "The Silence of the Lambs",
+  "creator": "Jonathan Demme",
+  "type": "Movie",
+  "genres": [
+   "thriller",
+   "horror",
+   "classics"
+  ],
+  "rating": 8.6,
+  "colors": [
+   "#2a3540",
+   "#0f141a"
+  ],
+  "font": "f-serif",
+  "motif": "eyeoff",
+  "year": null
+ },
+ {
+  "id": "a-quiet-place-m",
+  "title": "A Quiet Place",
+  "creator": "John Krasinski",
+  "type": "Movie",
+  "genres": [
+   "horror",
+   "scifi"
+  ],
+  "rating": 7.5,
+  "colors": [
+   "#1f3324",
+   "#3d1418"
+  ],
+  "font": "f-ital",
+  "motif": "ghost",
+  "year": 2018
+ },
+ {
+  "id": "it-m",
+  "title": "It",
+  "creator": "Andy Muschietti",
+  "type": "Movie",
+  "genres": [
+   "horror"
+  ],
+  "rating": 7.3,
+  "colors": [
+   "#1f3324",
+   "#3d1418"
+  ],
+  "font": "f-ital",
+  "motif": "ghost",
+  "year": 2017
+ },
+ {
+  "id": "the-shining-m",
+  "title": "The Shining",
+  "creator": "Stanley Kubrick",
+  "type": "Movie",
+  "genres": [
+   "horror",
+   "classics"
+  ],
+  "rating": 8.4,
+  "colors": [
+   "#1f3324",
+   "#3d1418"
+  ],
+  "font": "f-ital",
+  "motif": "house",
+  "year": 1980
+ },
+ {
+  "id": "midsommar-m",
+  "title": "Midsommar",
+  "creator": "Ari Aster",
+  "type": "Movie",
+  "genres": [
+   "horror",
+   "drama"
+  ],
+  "rating": 7.1,
+  "colors": [
+   "#1d2a33",
+   "#0b1115"
+  ],
+  "font": "f-ital",
+  "motif": "house",
+  "year": 2019
+ },
+ {
+  "id": "us-m",
+  "title": "Us",
+  "creator": "Jordan Peele",
+  "type": "Movie",
+  "genres": [
+   "horror",
+   "thriller"
+  ],
+  "rating": 6.8,
+  "colors": [
+   "#3a2a1a",
+   "#0c0805"
+  ],
+  "font": "f-dm",
+  "motif": "ghost",
+  "year": 2019
+ },
+ {
+  "id": "wednesday-s",
+  "title": "Wednesday",
+  "creator": "Tim Burton",
+  "type": "Series",
+  "genres": [
+   "horror",
+   "comedy",
+   "mystery"
+  ],
+  "rating": 8,
+  "colors": [
+   "#2a1a1a",
+   "#000000"
+  ],
+  "font": "f-serif",
+  "motif": "ghost",
+  "year": 2022
+ },
+ {
+  "id": "midnight-mass-s",
+  "title": "Midnight Mass",
+  "creator": "Mike Flanagan",
+  "type": "Series",
+  "genres": [
+   "horror",
+   "drama"
+  ],
+  "rating": 7.7,
+  "colors": [
+   "#1f3324",
+   "#3d1418"
+  ],
+  "font": "f-osw",
+  "motif": "house",
+  "year": null
+ },
+ {
+  "id": "tumbbad-m",
+  "title": "Tumbbad",
+  "creator": "Rahi Anil Barve",
+  "type": "Movie",
+  "genres": [
+   "horror",
+   "fantasy"
+  ],
+  "rating": 8.2,
+  "colors": [
+   "#3a2a1a",
+   "#0c0805"
+  ],
+  "font": "f-serif",
+  "motif": "house",
+  "year": null
+ },
+ {
+  "id": "the-babadook-m",
+  "title": "The Babadook",
+  "creator": "Jennifer Kent",
+  "type": "Movie",
+  "genres": [
+   "horror"
+  ],
+  "rating": 6.8,
+  "colors": [
+   "#2a1a1a",
+   "#000000"
+  ],
+  "font": "f-osw",
+  "motif": "moon",
+  "year": 2014
+ },
+ {
+  "id": "stree-m",
+  "title": "Stree",
+  "creator": "Amar Kaushik",
+  "type": "Movie",
+  "genres": [
+   "horror",
+   "comedy"
+  ],
+  "rating": 7.5,
+  "colors": [
+   "#2a1a1a",
+   "#000000"
+  ],
+  "font": "f-serif",
+  "motif": "ghost",
+  "year": 2018
+ },
+ {
+  "id": "talk-to-me-m",
+  "title": "Talk to Me",
+  "creator": "Danny & Michael Philippou",
+  "type": "Movie",
+  "genres": [
+   "horror"
+  ],
+  "rating": 7.1,
+  "colors": [
+   "#1f3324",
+   "#3d1418"
+  ],
+  "font": "f-ital",
+  "motif": "house",
+  "year": 2022
+ },
+ {
+  "id": "the-others-m",
+  "title": "The Others",
+  "creator": "Alejandro Amenábar",
+  "type": "Movie",
+  "genres": [
+   "horror",
+   "mystery"
+  ],
+  "rating": 7.6,
+  "colors": [
+   "#1f3324",
+   "#3d1418"
+  ],
+  "font": "f-osw",
+  "motif": "house",
+  "year": 2001
+ },
+ {
+  "id": "bird-box-m",
+  "title": "Bird Box",
+  "creator": "Susanne Bier",
+  "type": "Movie",
+  "genres": [
+   "horror",
+   "thriller"
+  ],
+  "rating": 6.6,
+  "colors": [
+   "#3a2a1a",
+   "#0c0805"
+  ],
+  "font": "f-serif",
+  "motif": "house",
+  "year": 2018
+ },
+ {
+  "id": "glass-onion-m",
+  "title": "Glass Onion",
+  "creator": "Rian Johnson",
+  "type": "Movie",
+  "genres": [
+   "mystery",
+   "comedy"
+  ],
+  "rating": 7.1,
+  "colors": [
+   "#3a3a26",
+   "#141408"
+  ],
+  "font": "f-dm",
+  "motif": "search",
+  "year": 2022
+ },
+ {
+  "id": "only-murders-in-the-building-s",
+  "title": "Only Murders in the Building",
+  "creator": "Steve Martin & John Hoffman",
+  "type": "Series",
+  "genres": [
+   "mystery",
+   "comedy"
+  ],
+  "rating": 8.1,
+  "colors": [
+   "#3a2c38",
+   "#140f15"
+  ],
+  "font": "f-osw",
+  "motif": "key",
+  "year": null
+ },
+ {
+  "id": "true-detective-s",
+  "title": "True Detective",
+  "creator": "Nic Pizzolatto",
+  "type": "Series",
+  "genres": [
+   "mystery",
+   "thriller"
+  ],
+  "rating": 8.9,
+  "colors": [
+   "#3a3a26",
+   "#141408"
+  ],
+  "font": "f-dm",
+  "motif": "search",
+  "year": null
+ },
+ {
+  "id": "broadchurch-s",
+  "title": "Broadchurch",
+  "creator": "Chris Chibnall",
+  "type": "Series",
+  "genres": [
+   "mystery",
+   "drama"
+  ],
+  "rating": 8.4,
+  "colors": [
+   "#3a2c38",
+   "#140f15"
+  ],
+  "font": "f-osw",
+  "motif": "key",
+  "year": null
+ },
+ {
+  "id": "big-little-lies-s",
+  "title": "Big Little Lies",
+  "creator": "David E. Kelley",
+  "type": "Series",
+  "genres": [
+   "mystery",
+   "drama"
+  ],
+  "rating": 8.5,
+  "colors": [
+   "#2b2b2b",
+   "#5a1a1a"
+  ],
+  "font": "f-serif",
+  "motif": "key",
+  "year": 2017
+ },
+ {
+  "id": "enola-holmes-m",
+  "title": "Enola Holmes",
+  "creator": "Harry Bradbeer",
+  "type": "Movie",
+  "genres": [
+   "mystery",
+   "action"
+  ],
+  "rating": 6.6,
+  "colors": [
+   "#2b2b2b",
+   "#5a1a1a"
+  ],
+  "font": "f-dm",
+  "motif": "key",
+  "year": 2020
+ },
+ {
+  "id": "dark-s",
+  "title": "Dark",
+  "creator": "Baran bo Odar & Jantje Friese",
+  "type": "Series",
+  "genres": [
+   "mystery",
+   "scifi"
+  ],
+  "rating": 8.7,
+  "colors": [
+   "#2b2b2b",
+   "#5a1a1a"
+  ],
+  "font": "f-osw",
+  "motif": "search",
+  "year": 2017
+ },
+ {
+  "id": "murder-on-the-orient-express-m",
+  "title": "Murder on the Orient Express",
+  "creator": "Kenneth Branagh",
+  "type": "Movie",
+  "genres": [
+   "mystery"
+  ],
+  "rating": 6.5,
+  "colors": [
+   "#2a3036",
+   "#0c0f12"
+  ],
+  "font": "f-ital",
+  "motif": "search",
+  "year": 2017
+ },
+ {
+  "id": "the-night-of-s",
+  "title": "The Night Of",
+  "creator": "Richard Price & Steven Zaillian",
+  "type": "Series",
+  "genres": [
+   "mystery",
+   "drama"
+  ],
+  "rating": 8.5,
+  "colors": [
+   "#3a3a26",
+   "#141408"
+  ],
+  "font": "f-ital",
+  "motif": "search",
+  "year": null
+ },
+ {
+  "id": "gone-baby-gone-m",
+  "title": "Gone Baby Gone",
+  "creator": "Ben Affleck",
+  "type": "Movie",
+  "genres": [
+   "mystery",
+   "thriller"
+  ],
+  "rating": 7.6,
+  "colors": [
+   "#3a2c38",
+   "#140f15"
+  ],
+  "font": "f-ital",
+  "motif": "search",
+  "year": null
+ },
+ {
+  "id": "planet-earth-ii-s",
+  "title": "Planet Earth II",
+  "creator": "BBC",
+  "type": "Series",
+  "genres": [
+   "documentary"
+  ],
+  "rating": 9.5,
+  "colors": [
+   "#1f5a3a",
+   "#0a2a1a"
+  ],
+  "font": "f-ital",
+  "motif": "compass",
+  "year": null
+ },
+ {
+  "id": "free-solo-m",
+  "title": "Free Solo",
+  "creator": "Chai Vasarhelyi & Jimmy Chin",
+  "type": "Movie",
+  "genres": [
+   "documentary"
+  ],
+  "rating": 8.1,
+  "colors": [
+   "#0c3a4a",
+   "#041820"
+  ],
+  "font": "f-serif",
+  "motif": "compass",
+  "year": 2018
+ },
+ {
+  "id": "the-social-dilemma-m",
+  "title": "The Social Dilemma",
+  "creator": "Jeff Orlowski",
+  "type": "Movie",
+  "genres": [
+   "documentary"
+  ],
+  "rating": 7.6,
+  "colors": [
+   "#e9e4da",
+   "#8a9a88"
+  ],
+  "font": "f-serif",
+  "motif": "globe",
+  "year": null
+ },
+ {
+  "id": "making-a-murderer-s",
+  "title": "Making a Murderer",
+  "creator": "Netflix",
+  "type": "Series",
+  "genres": [
+   "documentary",
+   "mystery"
+  ],
+  "rating": 8.5,
+  "colors": [
+   "#c8913a",
+   "#6a3a10"
+  ],
+  "font": "f-osw",
+  "motif": "globe",
+  "year": null
+ },
+ {
+  "id": "the-last-dance-s",
+  "title": "The Last Dance",
+  "creator": "ESPN",
+  "type": "Series",
+  "genres": [
+   "documentary"
+  ],
+  "rating": 9.1,
+  "colors": [
+   "#1f5a3a",
+   "#0a2a1a"
+  ],
+  "font": "f-osw",
+  "motif": "compass",
+  "year": null
+ },
+ {
+  "id": "icarus-m",
+  "title": "Icarus",
+  "creator": "Bryan Fogel",
+  "type": "Movie",
+  "genres": [
+   "documentary",
+   "thriller"
+  ],
+  "rating": 7.9,
+  "colors": [
+   "#0c3a4a",
+   "#041820"
+  ],
+  "font": "f-ital",
+  "motif": "globe",
+  "year": 2017
+ },
+ {
+  "id": "jiro-dreams-of-sushi-m",
+  "title": "Jiro Dreams of Sushi",
+  "creator": "David Gelb",
+  "type": "Movie",
+  "genres": [
+   "documentary"
+  ],
+  "rating": 7.8,
+  "colors": [
+   "#0c3a4a",
+   "#041820"
+  ],
+  "font": "f-osw",
+  "motif": "tear",
+  "year": null
+ },
+ {
+  "id": "chef-s-table-s",
+  "title": "Chef's Table",
+  "creator": "David Gelb",
+  "type": "Series",
+  "genres": [
+   "documentary"
+  ],
+  "rating": 8.5,
+  "colors": [
+   "#1f5a3a",
+   "#0a2a1a"
+  ],
+  "font": "f-dm",
+  "motif": "compass",
+  "year": null
+ },
+ {
+  "id": "blackfish-m",
+  "title": "Blackfish",
+  "creator": "Gabriela Cowperthwaite",
+  "type": "Movie",
+  "genres": [
+   "documentary"
+  ],
+  "rating": 8.1,
+  "colors": [
+   "#0c3a4a",
+   "#041820"
+  ],
+  "font": "f-ital",
+  "motif": "compass",
+  "year": 2013
+ },
+ {
+  "id": "13th-m",
+  "title": "13th",
+  "creator": "Ava DuVernay",
+  "type": "Movie",
+  "genres": [
+   "documentary"
+  ],
+  "rating": 8.2,
+  "colors": [
+   "#1f5a3a",
+   "#0a2a1a"
+  ],
+  "font": "f-osw",
+  "motif": "tear",
+  "year": 2016
+ },
+ {
+  "id": "the-elephant-whisperers-m",
+  "title": "The Elephant Whisperers",
+  "creator": "Kartiki Gonsalves",
+  "type": "Movie",
+  "genres": [
+   "documentary"
+  ],
+  "rating": 7.5,
+  "colors": [
+   "#1f5a3a",
+   "#0a2a1a"
+  ],
+  "font": "f-osw",
+  "motif": "globe",
+  "year": null
+ },
+ {
+  "id": "our-great-national-parks-s",
+  "title": "Our Great National Parks",
+  "creator": "Netflix",
+  "type": "Series",
+  "genres": [
+   "documentary"
+  ],
+  "rating": 8.1,
+  "colors": [
+   "#c8913a",
+   "#6a3a10"
+  ],
+  "font": "f-dm",
+  "motif": "globe",
+  "year": null
+ },
+ {
+  "id": "won-t-you-be-my-neighbor-m",
+  "title": "Won't You Be My Neighbor?",
+  "creator": "Morgan Neville",
+  "type": "Movie",
+  "genres": [
+   "documentary"
+  ],
+  "rating": 8.4,
+  "colors": [
+   "#1f5a3a",
+   "#0a2a1a"
+  ],
+  "font": "f-ital",
+  "motif": "compass",
+  "year": null
+ },
+ {
+  "id": "the-crown-s",
+  "title": "The Crown",
+  "creator": "Peter Morgan",
+  "type": "Series",
+  "genres": [
+   "drama"
+  ],
+  "rating": 8.6,
+  "colors": [
+   "#e9e4da",
+   "#a7b0a8"
+  ],
+  "font": "f-osw",
+  "motif": "mask",
+  "year": 2016
+ },
+ {
+  "id": "oppenheimer-m",
+  "title": "Oppenheimer",
+  "creator": "Christopher Nolan",
+  "type": "Movie",
+  "genres": [
+   "drama",
+   "thriller"
+  ],
+  "rating": 8.3,
+  "colors": [
+   "#7a2a1a",
+   "#2a0c08"
+  ],
+  "font": "f-dm",
+  "motif": "crown",
+  "year": 2023
+ },
+ {
+  "id": "little-women-m",
+  "title": "Little Women",
+  "creator": "Greta Gerwig",
+  "type": "Movie",
+  "genres": [
+   "drama",
+   "romance",
+   "classics"
+  ],
+  "rating": 7.8,
+  "colors": [
+   "#d8b080",
+   "#8a5a30"
+  ],
+  "font": "f-osw",
+  "motif": "tear",
+  "year": 2019
+ },
+ {
+  "id": "the-shawshank-redemption-m",
+  "title": "The Shawshank Redemption",
+  "creator": "Frank Darabont",
+  "type": "Movie",
+  "genres": [
+   "drama",
+   "classics"
+  ],
+  "rating": 9.3,
+  "colors": [
+   "#7a2a1a",
+   "#2a0c08"
+  ],
+  "font": "f-dm",
+  "motif": "crown",
+  "year": null
+ },
+ {
+  "id": "forrest-gump-m",
+  "title": "Forrest Gump",
+  "creator": "Robert Zemeckis",
+  "type": "Movie",
+  "genres": [
+   "drama",
+   "romance",
+   "comedy"
+  ],
+  "rating": 8.8,
+  "colors": [
+   "#d8b080",
+   "#8a5a30"
+  ],
+  "font": "f-osw",
+  "motif": "tear",
+  "year": null
+ },
+ {
+  "id": "3-idiots-m",
+  "title": "3 Idiots",
+  "creator": "Rajkumar Hirani",
+  "type": "Movie",
+  "genres": [
+   "comedy",
+   "drama"
+  ],
+  "rating": 8.4,
+  "colors": [
+   "#ffd08a",
+   "#f2a878"
+  ],
+  "font": "f-ital",
+  "motif": "laugh",
+  "year": null
+ },
+ {
+  "id": "panchayat-s",
+  "title": "Panchayat",
+  "creator": "TVF",
+  "type": "Series",
+  "genres": [
+   "comedy",
+   "drama"
+  ],
+  "rating": 9,
+  "colors": [
+   "#f2c94c",
+   "#c6862b"
+  ],
+  "font": "f-dm",
+  "motif": "coffee",
+  "year": null
+ },
+ {
+  "id": "kota-factory-s",
+  "title": "Kota Factory",
+  "creator": "TVF",
+  "type": "Series",
+  "genres": [
+   "drama"
+  ],
+  "rating": 9,
+  "colors": [
+   "#1f4d33",
+   "#0d2b1c"
+  ],
+  "font": "f-osw",
+  "motif": "crown",
+  "year": null
+ },
+ {
+  "id": "mare-of-easttown-s",
+  "title": "Mare of Easttown",
+  "creator": "Brad Ingelsby",
+  "type": "Series",
+  "genres": [
+   "drama",
+   "mystery"
+  ],
+  "rating": 8.4,
+  "colors": [
+   "#e9e4da",
+   "#a7b0a8"
+  ],
+  "font": "f-dm",
+  "motif": "tear",
+  "year": null
+ },
+ {
+  "id": "beef-s",
+  "title": "Beef",
+  "creator": "Lee Sung Jin",
+  "type": "Series",
+  "genres": [
+   "drama",
+   "comedy"
+  ],
+  "rating": 8,
+  "colors": [
+   "#1f4d33",
+   "#0d2b1c"
+  ],
+  "font": "f-dm",
+  "motif": "tear",
+  "year": 2023
+ },
+ {
+  "id": "pachinko-s",
+  "title": "Pachinko",
+  "creator": "Soo Hugh",
+  "type": "Series",
+  "genres": [
+   "drama"
+  ],
+  "rating": 8.4,
+  "colors": [
+   "#7a2a1a",
+   "#2a0c08"
+  ],
+  "font": "f-dm",
+  "motif": "mask",
+  "year": 2022
+ },
+ {
+  "id": "taare-zameen-par-m",
+  "title": "Taare Zameen Par",
+  "creator": "Aamir Khan",
+  "type": "Movie",
+  "genres": [
+   "drama"
+  ],
+  "rating": 8.3,
+  "colors": [
+   "#e9e4da",
+   "#a7b0a8"
+  ],
+  "font": "f-serif",
+  "motif": "tear",
+  "year": null
+ },
+ {
+  "id": "the-pursuit-of-happyness-m",
+  "title": "The Pursuit of Happyness",
+  "creator": "Gabriele Muccino",
+  "type": "Movie",
+  "genres": [
+   "drama"
+  ],
+  "rating": 8,
+  "colors": [
+   "#d8b080",
+   "#8a5a30"
+  ],
+  "font": "f-serif",
+  "motif": "tear",
+  "year": null
+ },
+ {
+  "id": "everything-everywhere-all-at-once-m",
+  "title": "Everything Everywhere All at Once",
+  "creator": "Daniels",
+  "type": "Movie",
+  "genres": [
+   "scifi",
+   "comedy",
+   "action"
+  ],
+  "rating": 7.8,
+  "colors": [
+   "#e09a3e",
+   "#7a3510"
+  ],
+  "font": "f-dm",
+  "motif": "planet",
+  "year": null
+ },
+ {
+  "id": "the-lord-of-the-rings-the-fellowship-of-the-ring-m",
+  "title": "The Lord of the Rings: The Fellowship of the Ring",
+  "creator": "Peter Jackson",
+  "type": "Movie",
+  "genres": [
+   "fantasy",
+   "action"
+  ],
+  "rating": 8.9,
+  "colors": [
+   "#d8a040",
+   "#7a3a10"
+  ],
+  "font": "f-dm",
+  "motif": "compass",
+  "year": null
+ },
+ {
+  "id": "harry-potter-and-the-philosopher-s-stone-m",
+  "title": "Harry Potter and the Philosopher's Stone",
+  "creator": "Chris Columbus",
+  "type": "Movie",
+  "genres": [
+   "fantasy"
+  ],
+  "rating": 7.6,
+  "colors": [
+   "#1b1b22",
+   "#5a0e18"
+  ],
+  "font": "f-dm",
+  "motif": "compass",
+  "year": null
+ },
+ {
+  "id": "spirited-away-m",
+  "title": "Spirited Away",
+  "creator": "Hayao Miyazaki",
+  "type": "Movie",
+  "genres": [
+   "fantasy"
+  ],
+  "rating": 8.6,
+  "colors": [
+   "#d8a040",
+   "#7a3a10"
+  ],
+  "font": "f-osw",
+  "motif": "sparkle",
+  "year": null
+ },
+ {
+  "id": "game-of-thrones-s",
+  "title": "Game of Thrones",
+  "creator": "HBO",
+  "type": "Series",
+  "genres": [
+   "fantasy",
+   "drama"
+  ],
+  "rating": 9.2,
+  "colors": [
+   "#1a2a4a",
+   "#4a1a5a"
+  ],
+  "font": "f-dm",
+  "motif": "compass",
+  "year": null
+ },
+ {
+  "id": "the-witcher-s",
+  "title": "The Witcher",
+  "creator": "Lauren Schmidt Hissrich",
+  "type": "Series",
+  "genres": [
+   "fantasy",
+   "action"
+  ],
+  "rating": 8,
+  "colors": [
+   "#1a2a4a",
+   "#4a1a5a"
+  ],
+  "font": "f-osw",
+  "motif": "compass",
+  "year": 2019
+ },
+ {
+  "id": "house-of-the-dragon-s",
+  "title": "House of the Dragon",
+  "creator": "HBO",
+  "type": "Series",
+  "genres": [
+   "fantasy",
+   "drama"
+  ],
+  "rating": 8.4,
+  "colors": [
+   "#2c4a2a",
+   "#14240f"
+  ],
+  "font": "f-dm",
+  "motif": "compass",
+  "year": null
+ },
+ {
+  "id": "black-mirror-s",
+  "title": "Black Mirror",
+  "creator": "Charlie Brooker",
+  "type": "Series",
+  "genres": [
+   "scifi",
+   "thriller"
+  ],
+  "rating": 8.7,
+  "colors": [
+   "#1f8a9a",
+   "#0a2a3a"
+  ],
+  "font": "f-dm",
+  "motif": "planet",
+  "year": 2011
+ },
+ {
+  "id": "severance-s",
+  "title": "Severance",
+  "creator": "Dan Erickson",
+  "type": "Series",
+  "genres": [
+   "scifi",
+   "thriller",
+   "mystery"
+  ],
+  "rating": 8.7,
+  "colors": [
+   "#3a1a4a",
+   "#0a1a2a"
+  ],
+  "font": "f-ital",
+  "motif": "star",
+  "year": 2022
+ },
+ {
+  "id": "the-last-of-us-s",
+  "title": "The Last of Us",
+  "creator": "Craig Mazin & Neil Druckmann",
+  "type": "Series",
+  "genres": [
+   "scifi",
+   "drama",
+   "horror"
+  ],
+  "rating": 8.7,
+  "colors": [
+   "#3a1a4a",
+   "#0a1a2a"
+  ],
+  "font": "f-serif",
+  "motif": "planet",
+  "year": 2023
+ },
+ {
+  "id": "blade-runner-2049-m",
+  "title": "Blade Runner 2049",
+  "creator": "Denis Villeneuve",
+  "type": "Movie",
+  "genres": [
+   "scifi"
+  ],
+  "rating": 8,
+  "colors": [
+   "#0f2340",
+   "#05080f"
+  ],
+  "font": "f-dm",
+  "motif": "planet",
+  "year": null
+ },
+ {
+  "id": "arrival-m",
+  "title": "Arrival",
+  "creator": "Denis Villeneuve",
+  "type": "Movie",
+  "genres": [
+   "scifi",
+   "drama"
+  ],
+  "rating": 7.9,
+  "colors": [
+   "#0f2340",
+   "#05080f"
+  ],
+  "font": "f-ital",
+  "motif": "planet",
+  "year": 2016
+ },
+ {
+  "id": "the-mandalorian-s",
+  "title": "The Mandalorian",
+  "creator": "Jon Favreau",
+  "type": "Series",
+  "genres": [
+   "scifi",
+   "action"
+  ],
+  "rating": 8.6,
+  "colors": [
+   "#0f2340",
+   "#05080f"
+  ],
+  "font": "f-dm",
+  "motif": "planet",
+  "year": 2019
+ },
+ {
+  "id": "avatar-m",
+  "title": "Avatar",
+  "creator": "James Cameron",
+  "type": "Movie",
+  "genres": [
+   "scifi",
+   "action"
+  ],
+  "rating": 7.9,
+  "colors": [
+   "#1f8a9a",
+   "#0a2a3a"
+  ],
+  "font": "f-dm",
+  "motif": "star",
+  "year": 2009
+ },
+ {
+  "id": "howl-s-moving-castle-m",
+  "title": "Howl's Moving Castle",
+  "creator": "Hayao Miyazaki",
+  "type": "Movie",
+  "genres": [
+   "fantasy",
+   "romance"
+  ],
+  "rating": 8.2,
+  "colors": [
+   "#3a1a4a",
+   "#0f0a1a"
+  ],
+  "font": "f-osw",
+  "motif": "sparkle",
+  "year": null
+ },
+ {
+  "id": "shadow-and-bone-s",
+  "title": "Shadow and Bone",
+  "creator": "Eric Heisserer",
+  "type": "Series",
+  "genres": [
+   "fantasy"
+  ],
+  "rating": 7.5,
+  "colors": [
+   "#1b1b22",
+   "#5a0e18"
+  ],
+  "font": "f-dm",
+  "motif": "sparkle",
+  "year": null
+ },
+ {
+  "id": "john-wick-m",
+  "title": "John Wick",
+  "creator": "Chad Stahelski",
+  "type": "Movie",
+  "genres": [
+   "action",
+   "thriller"
+  ],
+  "rating": 7.4,
+  "colors": [
+   "#e2782a",
+   "#5a1a08"
+  ],
+  "font": "f-serif",
+  "motif": "bolt",
+  "year": 2014
+ },
+ {
+  "id": "rrr-m",
+  "title": "RRR",
+  "creator": "S.S. Rajamouli",
+  "type": "Movie",
+  "genres": [
+   "action",
+   "drama"
+  ],
+  "rating": 7.8,
+  "colors": [
+   "#1a2a3a",
+   "#05080c"
+  ],
+  "font": "f-serif",
+  "motif": "car",
+  "year": 2022
+ },
+ {
+  "id": "mission-impossible-fallout-m",
+  "title": "Mission: Impossible – Fallout",
+  "creator": "Christopher McQuarrie",
+  "type": "Movie",
+  "genres": [
+   "action",
+   "thriller"
+  ],
+  "rating": 7.7,
+  "colors": [
+   "#8a1a1a",
+   "#1a0505"
+  ],
+  "font": "f-serif",
+  "motif": "car",
+  "year": null
+ },
+ {
+  "id": "spider-man-into-the-spider-verse-m",
+  "title": "Spider-Man: Into the Spider-Verse",
+  "creator": "Persichetti, Ramsey & Rothman",
+  "type": "Movie",
+  "genres": [
+   "action",
+   "fantasy",
+   "comedy"
+  ],
+  "rating": 8.4,
+  "colors": [
+   "#c87a3a",
+   "#3a2010"
+  ],
+  "font": "f-osw",
+  "motif": "swords",
+  "year": null
+ },
+ {
+  "id": "gladiator-m",
+  "title": "Gladiator",
+  "creator": "Ridley Scott",
+  "type": "Movie",
+  "genres": [
+   "action",
+   "drama"
+  ],
+  "rating": 8.5,
+  "colors": [
+   "#e2782a",
+   "#5a1a08"
+  ],
+  "font": "f-ital",
+  "motif": "bolt",
+  "year": 2000
+ },
+ {
+  "id": "the-boys-s",
+  "title": "The Boys",
+  "creator": "Eric Kripke",
+  "type": "Series",
+  "genres": [
+   "action",
+   "comedy"
+  ],
+  "rating": 8.7,
+  "colors": [
+   "#1a2a3a",
+   "#05080c"
+  ],
+  "font": "f-osw",
+  "motif": "bolt",
+  "year": 2019
+ },
+ {
+  "id": "baahubali-the-beginning-m",
+  "title": "Baahubali: The Beginning",
+  "creator": "S.S. Rajamouli",
+  "type": "Movie",
+  "genres": [
+   "action",
+   "fantasy"
+  ],
+  "rating": 8,
+  "colors": [
+   "#e2782a",
+   "#5a1a08"
+  ],
+  "font": "f-dm",
+  "motif": "car",
+  "year": null
+ },
+ {
+  "id": "jack-reacher-m",
+  "title": "Jack Reacher",
+  "creator": "Christopher McQuarrie",
+  "type": "Movie",
+  "genres": [
+   "action",
+   "thriller"
+  ],
+  "rating": 7,
+  "colors": [
+   "#8a1a1a",
+   "#1a0505"
+  ],
+  "font": "f-serif",
+  "motif": "bolt",
+  "year": 2012
+ },
+ {
+  "id": "reacher-s",
+  "title": "Reacher",
+  "creator": "Nick Santora",
+  "type": "Series",
+  "genres": [
+   "action",
+   "thriller"
+  ],
+  "rating": 8,
+  "colors": [
+   "#1a2a3a",
+   "#05080c"
+  ],
+  "font": "f-ital",
+  "motif": "swords",
+  "year": 2022
+ },
+ {
+  "id": "the-office-s",
+  "title": "The Office",
+  "creator": "Greg Daniels",
+  "type": "Series",
+  "genres": [
+   "comedy"
+  ],
+  "rating": 9,
+  "colors": [
+   "#ffd08a",
+   "#f2a878"
+  ],
+  "font": "f-serif",
+  "motif": "laugh",
+  "year": 2005
+ },
+ {
+  "id": "friends-s",
+  "title": "Friends",
+  "creator": "David Crane & Marta Kauffman",
+  "type": "Series",
+  "genres": [
+   "comedy",
+   "romance"
+  ],
+  "rating": 8.9,
+  "colors": [
+   "#ffd08a",
+   "#f2a878"
+  ],
+  "font": "f-serif",
+  "motif": "laugh",
+  "year": 1994
+ },
+ {
+  "id": "brooklyn-nine-nine-s",
+  "title": "Brooklyn Nine-Nine",
+  "creator": "Dan Goor & Michael Schur",
+  "type": "Series",
+  "genres": [
+   "comedy"
+  ],
+  "rating": 8.4,
+  "colors": [
+   "#e85a4f",
+   "#a8302a"
+  ],
+  "font": "f-ital",
+  "motif": "coffee",
+  "year": null
+ },
+ {
+  "id": "ted-lasso-s",
+  "title": "Ted Lasso",
+  "creator": "Bill Lawrence & Jason Sudeikis",
+  "type": "Series",
+  "genres": [
+   "comedy",
+   "drama"
+  ],
+  "rating": 8.8,
+  "colors": [
+   "#f2c94c",
+   "#c6862b"
+  ],
+  "font": "f-dm",
+  "motif": "laugh",
+  "year": 2020
+ },
+ {
+  "id": "abbott-elementary-s",
+  "title": "Abbott Elementary",
+  "creator": "Quinta Brunson",
+  "type": "Series",
+  "genres": [
+   "comedy"
+  ],
+  "rating": 8.2,
+  "colors": [
+   "#7fc6c9",
+   "#f2a7a0"
+  ],
+  "font": "f-ital",
+  "motif": "laugh",
+  "year": null
+ },
+ {
+  "id": "superbad-m",
+  "title": "Superbad",
+  "creator": "Greg Mottola",
+  "type": "Movie",
+  "genres": [
+   "comedy"
+  ],
+  "rating": 7.6,
+  "colors": [
+   "#6a7fd8",
+   "#2a3a8a"
+  ],
+  "font": "f-ital",
+  "motif": "laugh",
+  "year": 2007
+ },
+ {
+  "id": "the-grand-budapest-hotel-m",
+  "title": "The Grand Budapest Hotel",
+  "creator": "Wes Anderson",
+  "type": "Movie",
+  "genres": [
+   "comedy",
+   "drama"
+  ],
+  "rating": 8.1,
+  "colors": [
+   "#6a7fd8",
+   "#2a3a8a"
+  ],
+  "font": "f-dm",
+  "motif": "heart",
+  "year": null
+ },
+ {
+  "id": "barbie-m",
+  "title": "Barbie",
+  "creator": "Greta Gerwig",
+  "type": "Movie",
+  "genres": [
+   "comedy",
+   "fantasy"
+  ],
+  "rating": 6.8,
+  "colors": [
+   "#7fc6c9",
+   "#f2a7a0"
+  ],
+  "font": "f-ital",
+  "motif": "laugh",
+  "year": 2023
+ },
+ {
+  "id": "zindagi-na-milegi-dobara-m",
+  "title": "Zindagi Na Milegi Dobara",
+  "creator": "Zoya Akhtar",
+  "type": "Movie",
+  "genres": [
+   "comedy",
+   "drama"
+  ],
+  "rating": 8.2,
+  "colors": [
+   "#f2c94c",
+   "#c6862b"
+  ],
+  "font": "f-dm",
+  "motif": "laugh",
+  "year": null
+ },
+ {
+  "id": "modern-family-s",
+  "title": "Modern Family",
+  "creator": "Steven Levitan & Christopher Lloyd",
+  "type": "Series",
+  "genres": [
+   "comedy"
+  ],
+  "rating": 8.5,
+  "colors": [
+   "#e85a4f",
+   "#a8302a"
+  ],
+  "font": "f-osw",
+  "motif": "laugh",
+  "year": null
+ },
+ {
+  "id": "parks-and-recreation-s",
+  "title": "Parks and Recreation",
+  "creator": "Greg Daniels & Michael Schur",
+  "type": "Series",
+  "genres": [
+   "comedy"
+  ],
+  "rating": 8.6,
+  "colors": [
+   "#6a7fd8",
+   "#2a3a8a"
+  ],
+  "font": "f-ital",
+  "motif": "laugh",
+  "year": null
+ },
+ {
+  "id": "mean-girls-m",
+  "title": "Mean Girls",
+  "creator": "Mark Waters",
+  "type": "Movie",
+  "genres": [
+   "comedy"
+  ],
+  "rating": 7.1,
+  "colors": [
+   "#e85a4f",
+   "#a8302a"
+  ],
+  "font": "f-dm",
+  "motif": "heart",
+  "year": 2004
+ },
+ {
+  "id": "derry-girls-s",
+  "title": "Derry Girls",
+  "creator": "Lisa McGee",
+  "type": "Series",
+  "genres": [
+   "comedy"
+  ],
+  "rating": 8.5,
+  "colors": [
+   "#ffd08a",
+   "#f2a878"
+  ],
+  "font": "f-dm",
+  "motif": "coffee",
+  "year": 2018
+ },
+ {
+  "id": "hera-pheri-m",
+  "title": "Hera Pheri",
+  "creator": "Priyadarshan",
+  "type": "Movie",
+  "genres": [
+   "comedy",
+   "classics"
+  ],
+  "rating": 8.1,
+  "colors": [
+   "#e85a4f",
+   "#a8302a"
+  ],
+  "font": "f-osw",
+  "motif": "laugh",
+  "year": 2000
+ },
+ {
+  "id": "gilmore-girls-s",
+  "title": "Gilmore Girls",
+  "creator": "Amy Sherman-Palladino",
+  "type": "Series",
+  "genres": [
+   "comedy",
+   "drama",
+   "romance"
+  ],
+  "rating": 8.2,
+  "colors": [
+   "#7fc6c9",
+   "#f2a7a0"
+  ],
+  "font": "f-serif",
+  "motif": "laugh",
+  "year": null
+ },
+ {
+  "id": "the-marvelous-mrs-maisel-s",
+  "title": "The Marvelous Mrs. Maisel",
+  "creator": "Amy Sherman-Palladino",
+  "type": "Series",
+  "genres": [
+   "comedy",
+   "drama"
+  ],
+  "rating": 8.7,
+  "colors": [
+   "#ffd08a",
+   "#f2a878"
+  ],
+  "font": "f-osw",
+  "motif": "laugh",
+  "year": null
+ }
+]

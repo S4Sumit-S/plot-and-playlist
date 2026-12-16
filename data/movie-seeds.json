@@ -1,0 +1,3219 @@
+{
+  "_about": "Well-known films the 'catalog:grow' command looks up on OMDb (poster, plot, director, genres, IMDb rating). Grouped by genre so a smaller run still gets a good mix. Edit freely: [title, year]. Groups named after the newer genres are also used by \"npm run catalog:grow -- --genres\".",
+  "drama": [
+    [
+      "The Shawshank Redemption",
+      1994
+    ],
+    [
+      "The Godfather",
+      1972
+    ],
+    [
+      "The Godfather Part II",
+      1974
+    ],
+    [
+      "Schindler's List",
+      1993
+    ],
+    [
+      "Forrest Gump",
+      1994
+    ],
+    [
+      "Fight Club",
+      1999
+    ],
+    [
+      "Good Will Hunting",
+      1997
+    ],
+    [
+      "The Green Mile",
+      1999
+    ],
+    [
+      "Whiplash",
+      2014
+    ],
+    [
+      "The Pursuit of Happyness",
+      2006
+    ],
+    [
+      "A Beautiful Mind",
+      2001
+    ],
+    [
+      "The Social Network",
+      2010
+    ],
+    [
+      "Moonlight",
+      2016
+    ],
+    [
+      "Manchester by the Sea",
+      2016
+    ],
+    [
+      "12 Years a Slave",
+      2013
+    ],
+    [
+      "The King's Speech",
+      2010
+    ],
+    [
+      "Million Dollar Baby",
+      2004
+    ],
+    [
+      "Rocky",
+      1976
+    ],
+    [
+      "Dead Poets Society",
+      1989
+    ],
+    [
+      "Cinema Paradiso",
+      1988
+    ],
+    [
+      "Life Is Beautiful",
+      1997
+    ],
+    [
+      "The Pianist",
+      2002
+    ],
+    [
+      "Room",
+      2015
+    ],
+    [
+      "Spotlight",
+      2015
+    ],
+    [
+      "Marriage Story",
+      2019
+    ],
+    [
+      "Nomadland",
+      2020
+    ],
+    [
+      "Oppenheimer",
+      2023
+    ],
+    [
+      "Past Lives",
+      2023
+    ],
+    [
+      "Aftersun",
+      2022
+    ],
+    [
+      "Lady Bird",
+      2017
+    ],
+    [
+      "Boyhood",
+      2014
+    ],
+    [
+      "Birdman or (The Unexpected Virtue of Ignorance)",
+      2014
+    ],
+    [
+      "Parasite",
+      2019
+    ],
+    [
+      "Roma",
+      2018
+    ],
+    [
+      "Goodfellas",
+      1990
+    ],
+    [
+      "Taxi Driver",
+      1976
+    ],
+    [
+      "One Flew Over the Cuckoo's Nest",
+      1975
+    ],
+    [
+      "12 Angry Men",
+      1957
+    ],
+    [
+      "Casablanca",
+      1942
+    ],
+    [
+      "Citizen Kane",
+      1941
+    ],
+    [
+      "Slumdog Millionaire",
+      2008
+    ],
+    [
+      "Green Book",
+      2018
+    ],
+    [
+      "CODA",
+      2021
+    ],
+    [
+      "The Banshees of Inisherin",
+      2022
+    ],
+    [
+      "Anatomy of a Fall",
+      2023
+    ],
+    [
+      "Joker",
+      2019
+    ],
+    [
+      "There Will Be Blood",
+      2007
+    ],
+    [
+      "The Departed",
+      2006
+    ],
+    [
+      "Gran Torino",
+      2008
+    ],
+    [
+      "The Theory of Everything",
+      2014
+    ],
+    [
+      "The Imitation Game",
+      2014
+    ],
+    [
+      "Hidden Figures",
+      2016
+    ],
+    [
+      "Coco",
+      2017
+    ],
+    [
+      "Up",
+      2009
+    ],
+    [
+      "Inside Out",
+      2015
+    ],
+    [
+      "Toy Story",
+      1995
+    ],
+    [
+      "Spirited Away",
+      2001
+    ],
+    [
+      "WALL·E",
+      2008
+    ],
+    [
+      "Ratatouille",
+      2007
+    ],
+    [
+      "Finding Nemo",
+      2003
+    ],
+    [
+      "The Lion King",
+      1994
+    ],
+    [
+      "Soul",
+      2020
+    ],
+    [
+      "Your Name.",
+      2016
+    ]
+  ],
+  "thriller": [
+    [
+      "Se7en",
+      1995
+    ],
+    [
+      "The Silence of the Lambs",
+      1991
+    ],
+    [
+      "Inception",
+      2010
+    ],
+    [
+      "Memento",
+      2000
+    ],
+    [
+      "Shutter Island",
+      2010
+    ],
+    [
+      "Prisoners",
+      2013
+    ],
+    [
+      "Zodiac",
+      2007
+    ],
+    [
+      "Nightcrawler",
+      2014
+    ],
+    [
+      "The Prestige",
+      2006
+    ],
+    [
+      "Oldboy",
+      2003
+    ],
+    [
+      "Heat",
+      1995
+    ],
+    [
+      "Sicario",
+      2015
+    ],
+    [
+      "Psycho",
+      1960
+    ],
+    [
+      "Rear Window",
+      1954
+    ],
+    [
+      "Vertigo",
+      1958
+    ],
+    [
+      "North by Northwest",
+      1959
+    ],
+    [
+      "The Usual Suspects",
+      1995
+    ],
+    [
+      "Mystic River",
+      2003
+    ],
+    [
+      "The Bourne Identity",
+      2002
+    ],
+    [
+      "Uncut Gems",
+      2019
+    ],
+    [
+      "Collateral",
+      2004
+    ],
+    [
+      "Fargo",
+      1996
+    ],
+    [
+      "Pulp Fiction",
+      1994
+    ],
+    [
+      "Reservoir Dogs",
+      1992
+    ],
+    [
+      "No Country for Old Men",
+      2007
+    ],
+    [
+      "Black Swan",
+      2010
+    ],
+    [
+      "Nocturnal Animals",
+      2016
+    ],
+    [
+      "Searching",
+      2018
+    ],
+    [
+      "Split",
+      2016
+    ],
+    [
+      "The Invisible Man",
+      2020
+    ],
+    [
+      "Decision to Leave",
+      2022
+    ],
+    [
+      "The Talented Mr. Ripley",
+      1999
+    ],
+    [
+      "Panic Room",
+      2002
+    ],
+    [
+      "Inside Man",
+      2006
+    ],
+    [
+      "Memories of Murder",
+      2003
+    ],
+    [
+      "The Handmaiden",
+      2016
+    ],
+    [
+      "Burning",
+      2018
+    ],
+    [
+      "Misery",
+      1990
+    ],
+    [
+      "Gone Girl",
+      2014
+    ],
+    [
+      "The Departed",
+      2006
+    ],
+    [
+      "Parasite",
+      2019
+    ],
+    [
+      "Rebecca",
+      1940
+    ],
+    [
+      "Strangers on a Train",
+      1951
+    ],
+    [
+      "Cape Fear",
+      1991
+    ],
+    [
+      "The Game",
+      1997
+    ],
+    [
+      "Enemy",
+      2013
+    ],
+    [
+      "Wind River",
+      2017
+    ],
+    [
+      "Hell or High Water",
+      2016
+    ],
+    [
+      "The Fugitive",
+      1993
+    ]
+  ],
+  "mystery": [
+    [
+      "Knives Out",
+      2019
+    ],
+    [
+      "Glass Onion",
+      2022
+    ],
+    [
+      "Murder on the Orient Express",
+      2017
+    ],
+    [
+      "Death on the Nile",
+      2022
+    ],
+    [
+      "A Haunting in Venice",
+      2023
+    ],
+    [
+      "Chinatown",
+      1974
+    ],
+    [
+      "L.A. Confidential",
+      1997
+    ],
+    [
+      "The Girl with the Dragon Tattoo",
+      2011
+    ],
+    [
+      "Sherlock Holmes",
+      2009
+    ],
+    [
+      "Enola Holmes",
+      2020
+    ],
+    [
+      "Wind River",
+      2017
+    ],
+    [
+      "Rebecca",
+      1940
+    ],
+    [
+      "The Maltese Falcon",
+      1941
+    ],
+    [
+      "Identity",
+      2003
+    ],
+    [
+      "Clue",
+      1985
+    ],
+    [
+      "The Third Man",
+      1949
+    ],
+    [
+      "Dial M for Murder",
+      1954
+    ],
+    [
+      "See How They Run",
+      2022
+    ],
+    [
+      "Gone Baby Gone",
+      2007
+    ],
+    [
+      "Zodiac",
+      2007
+    ],
+    [
+      "Gone Girl",
+      2014
+    ],
+    [
+      "The Usual Suspects",
+      1995
+    ],
+    [
+      "Vertigo",
+      1958
+    ],
+    [
+      "Laura",
+      1944
+    ],
+    [
+      "The Big Sleep",
+      1946
+    ],
+    [
+      "Murder on the Orient Express",
+      1974
+    ],
+    [
+      "Evil Under the Sun",
+      1982
+    ],
+    [
+      "Rope",
+      1948
+    ],
+    [
+      "The Name of the Rose",
+      1986
+    ],
+    [
+      "Insomnia",
+      2002
+    ],
+    [
+      "Changeling",
+      2008
+    ],
+    [
+      "The Lady Vanishes",
+      1938
+    ],
+    [
+      "Anatomy of a Fall",
+      2023
+    ],
+    [
+      "The Others",
+      2001
+    ],
+    [
+      "Primal Fear",
+      1996
+    ],
+    [
+      "Shutter Island",
+      2010
+    ],
+    [
+      "Prisoners",
+      2013
+    ],
+    [
+      "Mystic River",
+      2003
+    ],
+    [
+      "The Pledge",
+      2001
+    ],
+    [
+      "Searching",
+      2018
+    ],
+    [
+      "Missing",
+      2023
+    ],
+    [
+      "The Nice Guys",
+      2016
+    ]
+  ],
+  "horror": [
+    [
+      "Hereditary",
+      2018
+    ],
+    [
+      "The Exorcist",
+      1973
+    ],
+    [
+      "A Quiet Place",
+      2018
+    ],
+    [
+      "The Conjuring",
+      2013
+    ],
+    [
+      "Get Out",
+      2017
+    ],
+    [
+      "Us",
+      2019
+    ],
+    [
+      "It Follows",
+      2014
+    ],
+    [
+      "The Babadook",
+      2014
+    ],
+    [
+      "Midsommar",
+      2019
+    ],
+    [
+      "The Witch",
+      2015
+    ],
+    [
+      "Halloween",
+      1978
+    ],
+    [
+      "Alien",
+      1979
+    ],
+    [
+      "The Thing",
+      1982
+    ],
+    [
+      "Scream",
+      1996
+    ],
+    [
+      "Rosemary's Baby",
+      1968
+    ],
+    [
+      "The Ring",
+      2002
+    ],
+    [
+      "Insidious",
+      2010
+    ],
+    [
+      "Sinister",
+      2012
+    ],
+    [
+      "Train to Busan",
+      2016
+    ],
+    [
+      "Talk to Me",
+      2022
+    ],
+    [
+      "Smile",
+      2022
+    ],
+    [
+      "Barbarian",
+      2022
+    ],
+    [
+      "Nope",
+      2022
+    ],
+    [
+      "The Others",
+      2001
+    ],
+    [
+      "The Sixth Sense",
+      1999
+    ],
+    [
+      "Saw",
+      2004
+    ],
+    [
+      "28 Days Later",
+      2002
+    ],
+    [
+      "Pearl",
+      2022
+    ],
+    [
+      "A Nightmare on Elm Street",
+      1984
+    ],
+    [
+      "The Cabin in the Woods",
+      2011
+    ],
+    [
+      "The Shining",
+      1980
+    ],
+    [
+      "Psycho",
+      1960
+    ],
+    [
+      "Jaws",
+      1975
+    ],
+    [
+      "The Texas Chain Saw Massacre",
+      1974
+    ],
+    [
+      "Evil Dead II",
+      1987
+    ],
+    [
+      "The Fly",
+      1986
+    ],
+    [
+      "Poltergeist",
+      1982
+    ],
+    [
+      "Candyman",
+      1992
+    ],
+    [
+      "The Blair Witch Project",
+      1999
+    ],
+    [
+      "It",
+      2017
+    ],
+    [
+      "Doctor Sleep",
+      2019
+    ],
+    [
+      "X",
+      2022
+    ],
+    [
+      "Longlegs",
+      2024
+    ],
+    [
+      "The Substance",
+      2024
+    ],
+    [
+      "Weapons",
+      2025
+    ]
+  ],
+  "romance": [
+    [
+      "Titanic",
+      1997
+    ],
+    [
+      "La La Land",
+      2016
+    ],
+    [
+      "Before Sunrise",
+      1995
+    ],
+    [
+      "Before Sunset",
+      2004
+    ],
+    [
+      "Notting Hill",
+      1999
+    ],
+    [
+      "When Harry Met Sally...",
+      1989
+    ],
+    [
+      "Pretty Woman",
+      1990
+    ],
+    [
+      "10 Things I Hate About You",
+      1999
+    ],
+    [
+      "Crazy, Stupid, Love.",
+      2011
+    ],
+    [
+      "About Time",
+      2013
+    ],
+    [
+      "The Proposal",
+      2009
+    ],
+    [
+      "Love Actually",
+      2003
+    ],
+    [
+      "Sleepless in Seattle",
+      1993
+    ],
+    [
+      "You've Got Mail",
+      1998
+    ],
+    [
+      "Eternal Sunshine of the Spotless Mind",
+      2004
+    ],
+    [
+      "Her",
+      2013
+    ],
+    [
+      "Call Me by Your Name",
+      2017
+    ],
+    [
+      "Brokeback Mountain",
+      2005
+    ],
+    [
+      "Roman Holiday",
+      1953
+    ],
+    [
+      "Sense and Sensibility",
+      1995
+    ],
+    [
+      "Emma.",
+      2020
+    ],
+    [
+      "Little Women",
+      2019
+    ],
+    [
+      "The Fault in Our Stars",
+      2014
+    ],
+    [
+      "A Walk to Remember",
+      2002
+    ],
+    [
+      "(500) Days of Summer",
+      2009
+    ],
+    [
+      "Silver Linings Playbook",
+      2012
+    ],
+    [
+      "The Big Sick",
+      2017
+    ],
+    [
+      "To All the Boys I've Loved Before",
+      2018
+    ],
+    [
+      "Anyone But You",
+      2023
+    ],
+    [
+      "Four Weddings and a Funeral",
+      1994
+    ],
+    [
+      "Bridget Jones's Diary",
+      2001
+    ],
+    [
+      "The Holiday",
+      2006
+    ],
+    [
+      "Amélie",
+      2001
+    ],
+    [
+      "In the Mood for Love",
+      2000
+    ],
+    [
+      "Atonement",
+      2007
+    ],
+    [
+      "Carol",
+      2015
+    ],
+    [
+      "The Shape of Water",
+      2017
+    ],
+    [
+      "Casablanca",
+      1942
+    ],
+    [
+      "Pride & Prejudice",
+      2005
+    ],
+    [
+      "The Notebook",
+      2004
+    ],
+    [
+      "Past Lives",
+      2023
+    ],
+    [
+      "Portrait of a Lady on Fire",
+      2019
+    ],
+    [
+      "Moonlight",
+      2016
+    ],
+    [
+      "Jerry Maguire",
+      1996
+    ],
+    [
+      "Ghost",
+      1990
+    ],
+    [
+      "Dirty Dancing",
+      1987
+    ],
+    [
+      "Crazy Rich Asians",
+      2018
+    ]
+  ],
+  "comedy": [
+    [
+      "Superbad",
+      2007
+    ],
+    [
+      "The Grand Budapest Hotel",
+      2014
+    ],
+    [
+      "Groundhog Day",
+      1993
+    ],
+    [
+      "Bridesmaids",
+      2011
+    ],
+    [
+      "The Hangover",
+      2009
+    ],
+    [
+      "Anchorman: The Legend of Ron Burgundy",
+      2004
+    ],
+    [
+      "Mean Girls",
+      2004
+    ],
+    [
+      "Hot Fuzz",
+      2007
+    ],
+    [
+      "Shaun of the Dead",
+      2004
+    ],
+    [
+      "Little Miss Sunshine",
+      2006
+    ],
+    [
+      "Jojo Rabbit",
+      2019
+    ],
+    [
+      "Booksmart",
+      2019
+    ],
+    [
+      "The Nice Guys",
+      2016
+    ],
+    [
+      "Monty Python and the Holy Grail",
+      1975
+    ],
+    [
+      "Some Like It Hot",
+      1959
+    ],
+    [
+      "Home Alone",
+      1990
+    ],
+    [
+      "Ferris Bueller's Day Off",
+      1986
+    ],
+    [
+      "Juno",
+      2007
+    ],
+    [
+      "Barbie",
+      2023
+    ],
+    [
+      "The Truman Show",
+      1998
+    ],
+    [
+      "Game Night",
+      2018
+    ],
+    [
+      "Palm Springs",
+      2020
+    ],
+    [
+      "Paddington 2",
+      2017
+    ],
+    [
+      "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+      1964
+    ],
+    [
+      "Airplane!",
+      1980
+    ],
+    [
+      "Clueless",
+      1995
+    ],
+    [
+      "Legally Blonde",
+      2001
+    ],
+    [
+      "Step Brothers",
+      2008
+    ],
+    [
+      "21 Jump Street",
+      2012
+    ],
+    [
+      "The Intouchables",
+      2011
+    ],
+    [
+      "What We Do in the Shadows",
+      2014
+    ],
+    [
+      "Mrs. Doubtfire",
+      1993
+    ],
+    [
+      "The Big Lebowski",
+      1998
+    ],
+    [
+      "The Princess Bride",
+      1987
+    ],
+    [
+      "Annie Hall",
+      1977
+    ],
+    [
+      "Tootsie",
+      1982
+    ],
+    [
+      "Office Space",
+      1999
+    ],
+    [
+      "Zoolander",
+      2001
+    ],
+    [
+      "Napoleon Dynamite",
+      2004
+    ],
+    [
+      "Tropic Thunder",
+      2008
+    ],
+    [
+      "In Bruges",
+      2008
+    ],
+    [
+      "The Death of Stalin",
+      2017
+    ],
+    [
+      "Knives Out",
+      2019
+    ],
+    [
+      "Free Guy",
+      2021
+    ],
+    [
+      "Hunt for the Wilderpeople",
+      2016
+    ],
+    [
+      "Elf",
+      2003
+    ],
+    [
+      "School of Rock",
+      2003
+    ],
+    [
+      "The Holdovers",
+      2023
+    ]
+  ],
+  "scifi": [
+    [
+      "Interstellar",
+      2014
+    ],
+    [
+      "The Matrix",
+      1999
+    ],
+    [
+      "Blade Runner",
+      1982
+    ],
+    [
+      "Blade Runner 2049",
+      2017
+    ],
+    [
+      "Arrival",
+      2016
+    ],
+    [
+      "Dune: Part Two",
+      2024
+    ],
+    [
+      "2001: A Space Odyssey",
+      1968
+    ],
+    [
+      "Star Wars",
+      1977
+    ],
+    [
+      "The Empire Strikes Back",
+      1980
+    ],
+    [
+      "Back to the Future",
+      1985
+    ],
+    [
+      "E.T. the Extra-Terrestrial",
+      1982
+    ],
+    [
+      "Jurassic Park",
+      1993
+    ],
+    [
+      "Terminator 2: Judgment Day",
+      1991
+    ],
+    [
+      "Ex Machina",
+      2014
+    ],
+    [
+      "Gravity",
+      2013
+    ],
+    [
+      "Edge of Tomorrow",
+      2014
+    ],
+    [
+      "District 9",
+      2009
+    ],
+    [
+      "Children of Men",
+      2006
+    ],
+    [
+      "Avatar",
+      2009
+    ],
+    [
+      "Annihilation",
+      2018
+    ],
+    [
+      "Minority Report",
+      2002
+    ],
+    [
+      "Looper",
+      2012
+    ],
+    [
+      "Moon",
+      2009
+    ],
+    [
+      "Close Encounters of the Third Kind",
+      1977
+    ],
+    [
+      "Everything Everywhere All at Once",
+      2022
+    ],
+    [
+      "Alien",
+      1979
+    ],
+    [
+      "Aliens",
+      1986
+    ],
+    [
+      "The Terminator",
+      1984
+    ],
+    [
+      "Inception",
+      2010
+    ],
+    [
+      "Dune",
+      2021
+    ],
+    [
+      "The Martian",
+      2015
+    ],
+    [
+      "Her",
+      2013
+    ],
+    [
+      "Contact",
+      1997
+    ],
+    [
+      "Gattaca",
+      1997
+    ],
+    [
+      "Total Recall",
+      1990
+    ],
+    [
+      "RoboCop",
+      1987
+    ],
+    [
+      "Star Trek",
+      2009
+    ],
+    [
+      "Star Wars: Episode VI - Return of the Jedi",
+      1983
+    ],
+    [
+      "Rogue One: A Star Wars Story",
+      2016
+    ],
+    [
+      "The Fifth Element",
+      1997
+    ],
+    [
+      "Planet of the Apes",
+      1968
+    ],
+    [
+      "War for the Planet of the Apes",
+      2017
+    ],
+    [
+      "Snowpiercer",
+      2013
+    ],
+    [
+      "Oblivion",
+      2013
+    ],
+    [
+      "Tenet",
+      2020
+    ],
+    [
+      "Primer",
+      2004
+    ],
+    [
+      "Source Code",
+      2011
+    ],
+    [
+      "WALL·E",
+      2008
+    ],
+    [
+      "Inside Out",
+      2015
+    ],
+    [
+      "The Day the Earth Stood Still",
+      1951
+    ],
+    [
+      "Furiosa: A Mad Max Saga",
+      2024
+    ]
+  ],
+  "fantasy": [
+    [
+      "The Lord of the Rings: The Fellowship of the Ring",
+      2001
+    ],
+    [
+      "The Lord of the Rings: The Two Towers",
+      2002
+    ],
+    [
+      "The Lord of the Rings: The Return of the King",
+      2003
+    ],
+    [
+      "Harry Potter and the Sorcerer's Stone",
+      2001
+    ],
+    [
+      "Harry Potter and the Prisoner of Azkaban",
+      2004
+    ],
+    [
+      "Harry Potter and the Deathly Hallows: Part 2",
+      2011
+    ],
+    [
+      "Pan's Labyrinth",
+      2006
+    ],
+    [
+      "The Princess Bride",
+      1987
+    ],
+    [
+      "Princess Mononoke",
+      1997
+    ],
+    [
+      "My Neighbor Totoro",
+      1988
+    ],
+    [
+      "Stardust",
+      2007
+    ],
+    [
+      "The Hobbit: An Unexpected Journey",
+      2012
+    ],
+    [
+      "Edward Scissorhands",
+      1990
+    ],
+    [
+      "Big Fish",
+      2003
+    ],
+    [
+      "Life of Pi",
+      2012
+    ],
+    [
+      "Spider-Man: Into the Spider-Verse",
+      2018
+    ],
+    [
+      "Avengers: Endgame",
+      2019
+    ],
+    [
+      "Black Panther",
+      2018
+    ],
+    [
+      "Guardians of the Galaxy",
+      2014
+    ],
+    [
+      "Wonder Woman",
+      2017
+    ],
+    [
+      "Harry Potter and the Chamber of Secrets",
+      2002
+    ],
+    [
+      "Harry Potter and the Goblet of Fire",
+      2005
+    ],
+    [
+      "Harry Potter and the Order of the Phoenix",
+      2007
+    ],
+    [
+      "Harry Potter and the Half-Blood Prince",
+      2009
+    ],
+    [
+      "Harry Potter and the Deathly Hallows: Part 1",
+      2010
+    ],
+    [
+      "Spirited Away",
+      2001
+    ],
+    [
+      "Howl's Moving Castle",
+      2004
+    ],
+    [
+      "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+      2005
+    ],
+    [
+      "The Wizard of Oz",
+      1939
+    ],
+    [
+      "The NeverEnding Story",
+      1984
+    ],
+    [
+      "Labyrinth",
+      1986
+    ],
+    [
+      "Willow",
+      1988
+    ],
+    [
+      "The Dark Crystal",
+      1982
+    ],
+    [
+      "Coraline",
+      2009
+    ],
+    [
+      "Fantastic Beasts and Where to Find Them",
+      2016
+    ],
+    [
+      "The Green Knight",
+      2021
+    ],
+    [
+      "Wicked",
+      2024
+    ],
+    [
+      "Dungeons & Dragons: Honor Among Thieves",
+      2023
+    ],
+    [
+      "The Shape of Water",
+      2017
+    ],
+    [
+      "Groundhog Day",
+      1993
+    ],
+    [
+      "Big",
+      1988
+    ],
+    [
+      "Ella Enchanted",
+      2004
+    ]
+  ],
+  "action": [
+    [
+      "The Dark Knight",
+      2008
+    ],
+    [
+      "Gladiator",
+      2000
+    ],
+    [
+      "Raiders of the Lost Ark",
+      1981
+    ],
+    [
+      "Die Hard",
+      1988
+    ],
+    [
+      "John Wick",
+      2014
+    ],
+    [
+      "Top Gun: Maverick",
+      2022
+    ],
+    [
+      "Mission: Impossible - Fallout",
+      2018
+    ],
+    [
+      "Batman Begins",
+      2005
+    ],
+    [
+      "Casino Royale",
+      2006
+    ],
+    [
+      "Skyfall",
+      2012
+    ],
+    [
+      "Kill Bill: Vol. 1",
+      2003
+    ],
+    [
+      "Saving Private Ryan",
+      1998
+    ],
+    [
+      "Braveheart",
+      1995
+    ],
+    [
+      "Pirates of the Caribbean: The Curse of the Black Pearl",
+      2003
+    ],
+    [
+      "Jaws",
+      1975
+    ],
+    [
+      "The Revenant",
+      2015
+    ],
+    [
+      "1917",
+      2019
+    ],
+    [
+      "Dunkirk",
+      2017
+    ],
+    [
+      "Crouching Tiger, Hidden Dragon",
+      2000
+    ],
+    [
+      "Seven Samurai",
+      1954
+    ],
+    [
+      "Mad Max: Fury Road",
+      2015
+    ],
+    [
+      "Logan",
+      2017
+    ],
+    [
+      "Speed",
+      1994
+    ],
+    [
+      "The Fugitive",
+      1993
+    ],
+    [
+      "Lawrence of Arabia",
+      1962
+    ],
+    [
+      "Apocalypse Now",
+      1979
+    ],
+    [
+      "Inglourious Basterds",
+      2009
+    ],
+    [
+      "Django Unchained",
+      2012
+    ],
+    [
+      "Baby Driver",
+      2017
+    ],
+    [
+      "The Bourne Ultimatum",
+      2007
+    ],
+    [
+      "Mission: Impossible - Dead Reckoning Part One",
+      2023
+    ],
+    [
+      "John Wick: Chapter 4",
+      2023
+    ],
+    [
+      "The Raid",
+      2011
+    ],
+    [
+      "Terminator 2: Judgment Day",
+      1991
+    ],
+    [
+      "Indiana Jones and the Last Crusade",
+      1989
+    ],
+    [
+      "The Matrix",
+      1999
+    ],
+    [
+      "Heat",
+      1995
+    ],
+    [
+      "Lethal Weapon",
+      1987
+    ],
+    [
+      "Point Break",
+      1991
+    ],
+    [
+      "Face/Off",
+      1997
+    ],
+    [
+      "Top Gun",
+      1986
+    ],
+    [
+      "Edge of Tomorrow",
+      2014
+    ],
+    [
+      "The Northman",
+      2022
+    ]
+  ],
+  "documentary": [
+    [
+      "Free Solo",
+      2018
+    ],
+    [
+      "March of the Penguins",
+      2005
+    ],
+    [
+      "Won't You Be My Neighbor?",
+      2018
+    ],
+    [
+      "Icarus",
+      2017
+    ],
+    [
+      "Searching for Sugar Man",
+      2012
+    ],
+    [
+      "Man on Wire",
+      2008
+    ],
+    [
+      "Jiro Dreams of Sushi",
+      2011
+    ],
+    [
+      "The Social Dilemma",
+      2020
+    ],
+    [
+      "My Octopus Teacher",
+      2020
+    ],
+    [
+      "Blackfish",
+      2013
+    ],
+    [
+      "An Inconvenient Truth",
+      2006
+    ],
+    [
+      "Amy",
+      2015
+    ],
+    [
+      "Senna",
+      2010
+    ],
+    [
+      "13th",
+      2016
+    ],
+    [
+      "Grizzly Man",
+      2005
+    ],
+    [
+      "Hoop Dreams",
+      1994
+    ],
+    [
+      "Fire of Love",
+      2022
+    ],
+    [
+      "All That Breathes",
+      2022
+    ],
+    [
+      "Period. End of Sentence.",
+      2018
+    ],
+    [
+      "Super Size Me",
+      2004
+    ],
+    [
+      "Bowling for Columbine",
+      2002
+    ],
+    [
+      "Fahrenheit 9/11",
+      2004
+    ],
+    [
+      "The Act of Killing",
+      2012
+    ],
+    [
+      "Citizenfour",
+      2014
+    ],
+    [
+      "O.J.: Made in America",
+      2016
+    ],
+    [
+      "Apollo 11",
+      2019
+    ],
+    [
+      "They Shall Not Grow Old",
+      2018
+    ],
+    [
+      "Honeyland",
+      2019
+    ],
+    [
+      "American Factory",
+      2019
+    ],
+    [
+      "The Last Dance",
+      2020
+    ],
+    [
+      "Seaspiracy",
+      2021
+    ],
+    [
+      "Navalny",
+      2022
+    ],
+    [
+      "20 Days in Mariupol",
+      2023
+    ],
+    [
+      "Exit Through the Gift Shop",
+      2010
+    ],
+    [
+      "Inside Job",
+      2010
+    ],
+    [
+      "The Fog of War",
+      2003
+    ],
+    [
+      "Planet Earth",
+      2006
+    ],
+    [
+      "Roadrunner: A Film About Anthony Bourdain",
+      2021
+    ],
+    [
+      "Summer of Soul (...Or, When the Revolution Could Not Be Televised)",
+      2021
+    ],
+    [
+      "Crip Camp",
+      2020
+    ],
+    [
+      "Particle Fever",
+      2013
+    ]
+  ],
+  "indian": [
+    [
+      "Sholay",
+      1975
+    ],
+    [
+      "Dilwale Dulhania Le Jayenge",
+      1995
+    ],
+    [
+      "Lagaan: Once Upon a Time in India",
+      2001
+    ],
+    [
+      "3 Idiots",
+      2009
+    ],
+    [
+      "Dangal",
+      2016
+    ],
+    [
+      "PK",
+      2014
+    ],
+    [
+      "Taare Zameen Par",
+      2007
+    ],
+    [
+      "Zindagi Na Milegi Dobara",
+      2011
+    ],
+    [
+      "Queen",
+      2013
+    ],
+    [
+      "Gully Boy",
+      2019
+    ],
+    [
+      "Andhadhun",
+      2018
+    ],
+    [
+      "Drishyam",
+      2015
+    ],
+    [
+      "Kahaani",
+      2012
+    ],
+    [
+      "Gangs of Wasseypur",
+      2012
+    ],
+    [
+      "Rang De Basanti",
+      2006
+    ],
+    [
+      "Swades",
+      2004
+    ],
+    [
+      "Chak De! India",
+      2007
+    ],
+    [
+      "Kabhi Khushi Kabhie Gham...",
+      2001
+    ],
+    [
+      "Kuch Kuch Hota Hai",
+      1998
+    ],
+    [
+      "Mughal-E-Azam",
+      1960
+    ],
+    [
+      "Pyaasa",
+      1957
+    ],
+    [
+      "Mother India",
+      1957
+    ],
+    [
+      "Anand",
+      1971
+    ],
+    [
+      "Golmaal",
+      1979
+    ],
+    [
+      "Jaane Bhi Do Yaaro",
+      1983
+    ],
+    [
+      "Dil Chahta Hai",
+      2001
+    ],
+    [
+      "Barfi!",
+      2012
+    ],
+    [
+      "The Lunchbox",
+      2013
+    ],
+    [
+      "Piku",
+      2015
+    ],
+    [
+      "Badhaai Ho",
+      2018
+    ],
+    [
+      "Stree",
+      2018
+    ],
+    [
+      "Tumbbad",
+      2018
+    ],
+    [
+      "Bhool Bhulaiyaa",
+      2007
+    ],
+    [
+      "Article 15",
+      2019
+    ],
+    [
+      "Pink",
+      2016
+    ],
+    [
+      "Talvar",
+      2015
+    ],
+    [
+      "Udaan",
+      2010
+    ],
+    [
+      "Haider",
+      2014
+    ],
+    [
+      "Omkara",
+      2006
+    ],
+    [
+      "Black Friday",
+      2004
+    ],
+    [
+      "Special 26",
+      2013
+    ],
+    [
+      "A Wednesday",
+      2008
+    ],
+    [
+      "Hera Pheri",
+      2000
+    ],
+    [
+      "Munna Bhai M.B.B.S.",
+      2003
+    ],
+    [
+      "Lage Raho Munna Bhai",
+      2006
+    ],
+    [
+      "Jab We Met",
+      2007
+    ],
+    [
+      "Yeh Jawaani Hai Deewani",
+      2013
+    ],
+    [
+      "Rockstar",
+      2011
+    ],
+    [
+      "Kal Ho Naa Ho",
+      2003
+    ],
+    [
+      "Devdas",
+      2002
+    ],
+    [
+      "Bajirao Mastani",
+      2015
+    ],
+    [
+      "12th Fail",
+      2023
+    ],
+    [
+      "Laapataa Ladies",
+      2023
+    ],
+    [
+      "Jawan",
+      2023
+    ],
+    [
+      "Shershaah",
+      2021
+    ],
+    [
+      "Uri: The Surgical Strike",
+      2019
+    ],
+    [
+      "Sardar Udham",
+      2021
+    ],
+    [
+      "Kantara",
+      2022
+    ],
+    [
+      "K.G.F: Chapter 1",
+      2018
+    ],
+    [
+      "K.G.F: Chapter 2",
+      2022
+    ],
+    [
+      "Baahubali: The Beginning",
+      2015
+    ],
+    [
+      "Baahubali 2: The Conclusion",
+      2017
+    ],
+    [
+      "RRR",
+      2022
+    ],
+    [
+      "Vikram",
+      2022
+    ],
+    [
+      "Super Deluxe",
+      2019
+    ],
+    [
+      "Kumbalangi Nights",
+      2019
+    ],
+    [
+      "Premam",
+      2015
+    ],
+    [
+      "Drishyam",
+      2013
+    ],
+    [
+      "Manjummel Boys",
+      2024
+    ],
+    [
+      "Jai Bhim",
+      2021
+    ],
+    [
+      "Soorarai Pottru",
+      2020
+    ],
+    [
+      "Asuran",
+      2019
+    ],
+    [
+      "96",
+      2018
+    ],
+    [
+      "Pather Panchali",
+      1955
+    ],
+    [
+      "Nayakan",
+      1987
+    ],
+    [
+      "Anbe Sivam",
+      2003
+    ],
+    [
+      "Sairat",
+      2016
+    ],
+    [
+      "Court",
+      2014
+    ],
+    [
+      "Masaan",
+      2015
+    ],
+    [
+      "Newton",
+      2017
+    ]
+  ],
+  "psychological-thriller": [
+    [
+      "Black Swan",
+      2010
+    ],
+    [
+      "Memento",
+      2000
+    ],
+    [
+      "Shutter Island",
+      2010
+    ],
+    [
+      "Gone Girl",
+      2014
+    ],
+    [
+      "Prisoners",
+      2013
+    ],
+    [
+      "Nightcrawler",
+      2014
+    ],
+    [
+      "The Machinist",
+      2004
+    ],
+    [
+      "Fight Club",
+      1999
+    ],
+    [
+      "Mulholland Drive",
+      2001
+    ],
+    [
+      "Oldboy",
+      2003
+    ],
+    [
+      "Split",
+      2016
+    ],
+    [
+      "Enemy",
+      2013
+    ],
+    [
+      "Nocturnal Animals",
+      2016
+    ],
+    [
+      "The Talented Mr. Ripley",
+      1999
+    ],
+    [
+      "Vertigo",
+      1958
+    ],
+    [
+      "Rear Window",
+      1954
+    ],
+    [
+      "Psycho",
+      1960
+    ],
+    [
+      "The Silence of the Lambs",
+      1991
+    ],
+    [
+      "Se7en",
+      1995
+    ],
+    [
+      "Zodiac",
+      2007
+    ],
+    [
+      "Primal Fear",
+      1996
+    ],
+    [
+      "Identity",
+      2003
+    ],
+    [
+      "The Gift",
+      2015
+    ],
+    [
+      "Gaslight",
+      1944
+    ],
+    [
+      "Joker",
+      2019
+    ],
+    [
+      "The Invisible Guest",
+      2016
+    ],
+    [
+      "The Prestige",
+      2006
+    ],
+    [
+      "Saltburn",
+      2023
+    ],
+    [
+      "Burning",
+      2018
+    ],
+    [
+      "Misery",
+      1990
+    ],
+    [
+      "Drishyam",
+      2015
+    ],
+    [
+      "Andhadhun",
+      2018
+    ],
+    [
+      "Kahaani",
+      2012
+    ],
+    [
+      "Ratsasan",
+      2018
+    ],
+    [
+      "Talaash",
+      2012
+    ],
+    [
+      "Raman Raghav 2.0",
+      2016
+    ],
+    [
+      "Badla",
+      2019
+    ]
+  ],
+  "psychological-horror": [
+    [
+      "Hereditary",
+      2018
+    ],
+    [
+      "The Babadook",
+      2014
+    ],
+    [
+      "Midsommar",
+      2019
+    ],
+    [
+      "The Witch",
+      2015
+    ],
+    [
+      "Get Out",
+      2017
+    ],
+    [
+      "Us",
+      2019
+    ],
+    [
+      "It Follows",
+      2014
+    ],
+    [
+      "The Others",
+      2001
+    ],
+    [
+      "The Sixth Sense",
+      1999
+    ],
+    [
+      "Jacob's Ladder",
+      1990
+    ],
+    [
+      "The Lighthouse",
+      2019
+    ],
+    [
+      "Session 9",
+      2001
+    ],
+    [
+      "Talk to Me",
+      2022
+    ],
+    [
+      "Smile",
+      2022
+    ],
+    [
+      "Saint Maud",
+      2019
+    ],
+    [
+      "Relic",
+      2020
+    ],
+    [
+      "Pearl",
+      2022
+    ],
+    [
+      "Repulsion",
+      1965
+    ],
+    [
+      "Rosemary's Baby",
+      1968
+    ],
+    [
+      "The Shining",
+      1980
+    ],
+    [
+      "Lake Mungo",
+      2008
+    ],
+    [
+      "I'm Thinking of Ending Things",
+      2020
+    ],
+    [
+      "Men",
+      2022
+    ],
+    [
+      "Annihilation",
+      2018
+    ],
+    [
+      "Bird Box",
+      2018
+    ],
+    [
+      "Tumbbad",
+      2018
+    ],
+    [
+      "Bulbbul",
+      2020
+    ],
+    [
+      "Pari",
+      2018
+    ],
+    [
+      "13B",
+      2009
+    ],
+    [
+      "Bhoot",
+      2003
+    ],
+    [
+      "Manichitrathazhu",
+      1993
+    ]
+  ],
+  "gore": [
+    [
+      "Saw",
+      2004
+    ],
+    [
+      "Saw II",
+      2005
+    ],
+    [
+      "Hostel",
+      2005
+    ],
+    [
+      "Terrifier",
+      2016
+    ],
+    [
+      "Terrifier 2",
+      2022
+    ],
+    [
+      "The Evil Dead",
+      1981
+    ],
+    [
+      "Evil Dead II",
+      1987
+    ],
+    [
+      "Evil Dead",
+      2013
+    ],
+    [
+      "Evil Dead Rise",
+      2023
+    ],
+    [
+      "The Texas Chain Saw Massacre",
+      1974
+    ],
+    [
+      "Hellraiser",
+      1987
+    ],
+    [
+      "The Thing",
+      1982
+    ],
+    [
+      "Martyrs",
+      2008
+    ],
+    [
+      "Braindead",
+      1992
+    ],
+    [
+      "Re-Animator",
+      1985
+    ],
+    [
+      "Audition",
+      1999
+    ],
+    [
+      "Raw",
+      2016
+    ],
+    [
+      "X",
+      2022
+    ],
+    [
+      "Wrong Turn",
+      2003
+    ],
+    [
+      "The Hills Have Eyes",
+      2006
+    ],
+    [
+      "Final Destination",
+      2000
+    ],
+    [
+      "The Substance",
+      2024
+    ],
+    [
+      "Barbarian",
+      2022
+    ],
+    [
+      "Malignant",
+      2021
+    ],
+    [
+      "The Descent",
+      2005
+    ],
+    [
+      "Green Room",
+      2015
+    ],
+    [
+      "Bone Tomahawk",
+      2015
+    ],
+    [
+      "Dawn of the Dead",
+      2004
+    ],
+    [
+      "Overlord",
+      2018
+    ],
+    [
+      "Kill",
+      2023
+    ],
+    [
+      "Marco",
+      2024
+    ]
+  ],
+  "animation": [
+    [
+      "Spirited Away",
+      2001
+    ],
+    [
+      "My Neighbor Totoro",
+      1988
+    ],
+    [
+      "Howl's Moving Castle",
+      2004
+    ],
+    [
+      "Princess Mononoke",
+      1997
+    ],
+    [
+      "Your Name.",
+      2016
+    ],
+    [
+      "A Silent Voice",
+      2016
+    ],
+    [
+      "Spider-Man: Into the Spider-Verse",
+      2018
+    ],
+    [
+      "Spider-Man: Across the Spider-Verse",
+      2023
+    ],
+    [
+      "Toy Story",
+      1995
+    ],
+    [
+      "Toy Story 3",
+      2010
+    ],
+    [
+      "Up",
+      2009
+    ],
+    [
+      "Inside Out",
+      2015
+    ],
+    [
+      "Coco",
+      2017
+    ],
+    [
+      "WALL·E",
+      2008
+    ],
+    [
+      "Ratatouille",
+      2007
+    ],
+    [
+      "Finding Nemo",
+      2003
+    ],
+    [
+      "The Lion King",
+      1994
+    ],
+    [
+      "Frozen",
+      2013
+    ],
+    [
+      "Shrek",
+      2001
+    ],
+    [
+      "The Incredibles",
+      2004
+    ],
+    [
+      "Kung Fu Panda",
+      2008
+    ],
+    [
+      "How to Train Your Dragon",
+      2010
+    ],
+    [
+      "Zootopia",
+      2016
+    ],
+    [
+      "Moana",
+      2016
+    ],
+    [
+      "Soul",
+      2020
+    ],
+    [
+      "Encanto",
+      2021
+    ],
+    [
+      "The Iron Giant",
+      1999
+    ],
+    [
+      "Grave of the Fireflies",
+      1988
+    ],
+    [
+      "Akira",
+      1988
+    ],
+    [
+      "Perfect Blue",
+      1997
+    ],
+    [
+      "Klaus",
+      2019
+    ],
+    [
+      "The Boy and the Heron",
+      2023
+    ],
+    [
+      "Wolfwalkers",
+      2020
+    ],
+    [
+      "Coraline",
+      2009
+    ],
+    [
+      "Puss in Boots: The Last Wish",
+      2022
+    ],
+    [
+      "The Mitchells vs. the Machines",
+      2021
+    ],
+    [
+      "Weathering with You",
+      2019
+    ],
+    [
+      "Suzume",
+      2022
+    ],
+    [
+      "Mahavatar Narsimha",
+      2025
+    ]
+  ],
+  "historical": [
+    [
+      "Oppenheimer",
+      2023
+    ],
+    [
+      "1917",
+      2019
+    ],
+    [
+      "Dunkirk",
+      2017
+    ],
+    [
+      "Saving Private Ryan",
+      1998
+    ],
+    [
+      "Schindler's List",
+      1993
+    ],
+    [
+      "Gladiator",
+      2000
+    ],
+    [
+      "Braveheart",
+      1995
+    ],
+    [
+      "The Pianist",
+      2002
+    ],
+    [
+      "Hacksaw Ridge",
+      2016
+    ],
+    [
+      "Full Metal Jacket",
+      1987
+    ],
+    [
+      "Apocalypse Now",
+      1979
+    ],
+    [
+      "Platoon",
+      1986
+    ],
+    [
+      "Come and See",
+      1985
+    ],
+    [
+      "All Quiet on the Western Front",
+      2022
+    ],
+    [
+      "Inglourious Basterds",
+      2009
+    ],
+    [
+      "Darkest Hour",
+      2017
+    ],
+    [
+      "The King's Speech",
+      2010
+    ],
+    [
+      "Lincoln",
+      2012
+    ],
+    [
+      "12 Years a Slave",
+      2013
+    ],
+    [
+      "Hidden Figures",
+      2016
+    ],
+    [
+      "The Imitation Game",
+      2014
+    ],
+    [
+      "Amadeus",
+      1984
+    ],
+    [
+      "Lawrence of Arabia",
+      1962
+    ],
+    [
+      "Ben-Hur",
+      1959
+    ],
+    [
+      "The Last Samurai",
+      2003
+    ],
+    [
+      "Napoleon",
+      2023
+    ],
+    [
+      "Killers of the Flower Moon",
+      2023
+    ],
+    [
+      "Lagaan",
+      2001
+    ],
+    [
+      "Jodhaa Akbar",
+      2008
+    ],
+    [
+      "Bajirao Mastani",
+      2015
+    ],
+    [
+      "Padmaavat",
+      2018
+    ],
+    [
+      "Sardar Udham",
+      2021
+    ],
+    [
+      "Uri: The Surgical Strike",
+      2019
+    ],
+    [
+      "Border",
+      1997
+    ],
+    [
+      "Shershaah",
+      2021
+    ],
+    [
+      "Tanhaji",
+      2020
+    ],
+    [
+      "Gandhi",
+      1982
+    ],
+    [
+      "Bhaag Milkha Bhaag",
+      2013
+    ],
+    [
+      "Mughal-E-Azam",
+      1960
+    ]
+  ],
+  "family": [
+    [
+      "Paddington",
+      2014
+    ],
+    [
+      "Paddington 2",
+      2017
+    ],
+    [
+      "Home Alone",
+      1990
+    ],
+    [
+      "Matilda",
+      1996
+    ],
+    [
+      "Mary Poppins",
+      1964
+    ],
+    [
+      "The Sound of Music",
+      1965
+    ],
+    [
+      "E.T. the Extra-Terrestrial",
+      1982
+    ],
+    [
+      "The Parent Trap",
+      1998
+    ],
+    [
+      "Night at the Museum",
+      2006
+    ],
+    [
+      "Jumanji",
+      1995
+    ],
+    [
+      "Babe",
+      1995
+    ],
+    [
+      "Wonder",
+      2017
+    ],
+    [
+      "Charlie and the Chocolate Factory",
+      2005
+    ],
+    [
+      "Wonka",
+      2023
+    ],
+    [
+      "Hugo",
+      2011
+    ],
+    [
+      "The Goonies",
+      1985
+    ],
+    [
+      "Taare Zameen Par",
+      2007
+    ],
+    [
+      "Stanley Ka Dabba",
+      2011
+    ],
+    [
+      "I Am Kalam",
+      2010
+    ],
+    [
+      "Koi... Mil Gaya",
+      2003
+    ],
+    [
+      "Chillar Party",
+      2011
+    ],
+    [
+      "The Jungle Book",
+      2016
+    ],
+    [
+      "Despicable Me",
+      2010
+    ],
+    [
+      "Ice Age",
+      2002
+    ],
+    [
+      "Madagascar",
+      2005
+    ],
+    [
+      "Harry Potter and the Sorcerer's Stone",
+      2001
+    ],
+    [
+      "Little Women",
+      2019
+    ],
+    [
+      "Enola Holmes",
+      2020
+    ],
+    [
+      "The Princess Bride",
+      1987
+    ],
+    [
+      "Back to the Future",
+      1985
+    ],
+    [
+      "School of Rock",
+      2003
+    ],
+    [
+      "Elf",
+      2003
+    ],
+    [
+      "The Muppet Christmas Carol",
+      1992
+    ]
+  ],
+  "superhero": [
+    [
+      "The Dark Knight",
+      2008
+    ],
+    [
+      "Batman Begins",
+      2005
+    ],
+    [
+      "The Dark Knight Rises",
+      2012
+    ],
+    [
+      "The Batman",
+      2022
+    ],
+    [
+      "Spider-Man 2",
+      2004
+    ],
+    [
+      "Spider-Man: No Way Home",
+      2021
+    ],
+    [
+      "Iron Man",
+      2008
+    ],
+    [
+      "The Avengers",
+      2012
+    ],
+    [
+      "Avengers: Infinity War",
+      2018
+    ],
+    [
+      "Avengers: Endgame",
+      2019
+    ],
+    [
+      "Black Panther",
+      2018
+    ],
+    [
+      "Guardians of the Galaxy",
+      2014
+    ],
+    [
+      "Logan",
+      2017
+    ],
+    [
+      "X-Men: Days of Future Past",
+      2014
+    ],
+    [
+      "Deadpool",
+      2016
+    ],
+    [
+      "Deadpool & Wolverine",
+      2024
+    ],
+    [
+      "Wonder Woman",
+      2017
+    ],
+    [
+      "Man of Steel",
+      2013
+    ],
+    [
+      "Superman",
+      1978
+    ],
+    [
+      "Superman",
+      2025
+    ],
+    [
+      "Thor: Ragnarok",
+      2017
+    ],
+    [
+      "Captain America: The Winter Soldier",
+      2014
+    ],
+    [
+      "Incredibles 2",
+      2018
+    ],
+    [
+      "Watchmen",
+      2009
+    ],
+    [
+      "Unbreakable",
+      2000
+    ],
+    [
+      "Chronicle",
+      2012
+    ],
+    [
+      "Megamind",
+      2010
+    ],
+    [
+      "Thunderbolts*",
+      2025
+    ],
+    [
+      "Krrish",
+      2006
+    ],
+    [
+      "Minnal Murali",
+      2021
+    ],
+    [
+      "Ra.One",
+      2011
+    ],
+    [
+      "Hanu-Man",
+      2024
+    ],
+    [
+      "Mr. India",
+      1987
+    ],
+    [
+      "Brahmastra Part One: Shiva",
+      2022
+    ]
+  ]
+}

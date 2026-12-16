@@ -1,0 +1,1 @@
+ALTER TABLE "titles" ADD COLUMN "metadata_synced_at" timestamp;

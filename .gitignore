@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+.env
+.env*.local
+*.log
+coverage/
+playwright-report/
+test-results/
+.DS_Store
+
+# Downloads kept by `npm run catalog:grow`
+data/.grow-cache/
+
+missing-synopsis.csv
+catalog-sort-report.csv
